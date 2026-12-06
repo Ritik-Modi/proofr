@@ -50,5 +50,13 @@ export const COLLEGES: CollegeEntry[] = [
   { id: "amity", name: "Amity University", city: "noida", aliases: ["amity university", "amity"] },
   { id: "iim-ahmedabad", name: "IIM Ahmedabad", city: "ahmedabad", aliases: ["iim ahmedabad", "iima", "indian institute of management ahmedabad"] },
   { id: "iim-bangalore", name: "IIM Bangalore", city: "bengaluru", aliases: ["iim bangalore", "iimb", "indian institute of management bangalore"] },
+  { id: "iim-kozhikode", name: "IIM Kozhikode", city: "kozhikode", aliases: ["iim kozhikode", "iimk", "indian institute of management kozhikode"] },
+  { id: "isb", name: "Indian School of Business", city: "hyderabad", aliases: ["indian school of business", "isb hyderabad", "isb"] },
+  // Abroad (founders in the seed data studied here)
+  { id: "harvard", name: "Harvard University", city: "cambridge-ma", aliases: ["harvard university", "harvard business school", "harvard law school", "harvard kennedy school", "harvard"] },
+  { id: "oxford", name: "University of Oxford", city: "oxford", aliases: ["university of oxford", "oxford university"] },
+  { id: "uc-berkeley", name: "UC Berkeley", city: "berkeley", aliases: ["uc berkeley", "university of california berkeley", "university of california, berkeley", "berkeley"] },
+  { id: "duke", name: "Duke University", city: "durham-nc", aliases: ["duke university"] },
+  { id: "rose-hulman", name: "Rose-Hulman Institute of Technology", city: "terre-haute", aliases: ["rose-hulman institute of technology", "rose-hulman", "rose hulman"] },
   { id: "iim-calcutta", name: "IIM Calcutta", city: "kolkata", aliases: ["iim calcutta", "iimc", "indian institute of management calcutta"] },
 ];

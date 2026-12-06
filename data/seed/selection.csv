@@ -1,0 +1,74 @@
+slug,name,source,hard_filter,stack_fit,domain_fit,founder_track,momentum,location_fit,total,decision,reason
+adalat-ai,Adalat AI,yc,pass,2,1,0,2,2,7,kept,AI for courts; TS/Next.js remote-India full-stack roles
+algouniversity,AlgoUniversity,yc,pass,1,2,1,0,2,6,kept,Job-focused tech education; React/Python
+bimaplan,Bimaplan,yc,pass,0,1,1,0,2,4,kept,"Insurtech; no stack signal, older funding"
+bolna-ai,Bolna AI,yc,pass,2,2,1,2,2,9,kept,Voice AI infra; TS repos; seed Jan 2026
+cardboard,Cardboard,yc,pass,1,2,2,2,2,9,kept,W26; founding design engineer + full-stack roles
+clickpe,ClickPe,yc,pass,0,2,2,0,1,5,kept,Lending tech; 2 people; Go/Python backend
+clueso,Clueso,yc,pass,0,2,1,2,2,7,kept,AI video for B2B; Series A Oct 2026
+fampay,FamPay,yc,pass,0,2,1,0,2,5,kept,Teen payments; Python/Django
+flatx,FlatX,yc,pass,0,1,2,0,2,5,kept,Consumer rentals; 2 people
+floworks,Floworks,yc,pass,0,2,1,0,2,5,kept,AI sales agents
+frekil,Frekil,yc,pass,0,1,2,1,2,6,kept,Healthcare AI; 2 engineers
+gosats,GoSats,yc,pass,2,2,1,2,2,9,kept,Node.js/React Native full-stack; Series A Apr 2026
+heysol,CORE,yc,pass,2,2,2,1,2,9,kept,Open-source TypeScript AI assistant; 3 people
+infinity,Infinity,yc,pass,0,2,2,1,2,7,kept,Cross-border business banking; Java backend
+lab0,Lab0,yc,pass,1,2,2,2,2,9,kept,Agent harness for ERP; MTS roles in Bengaluru
+optifye-ai,Optifye.ai,yc,pass,1,1,2,1,1,6,kept,"Founding engineer roles, Delhi/Gurugram"
+paasa,Paasa,yc,pass,0,2,2,1,1,6,kept,"Consumer fintech, Gurugram"
+redapto,Redapto,yc,pass,0,2,2,2,2,8,kept,F25 B2B AI; 7 people
+ressl-ai,Ressl AI,yc,pass,0,2,2,2,2,8,kept,W26 agent training; 3 people
+retape,Retape,yc,pass,0,2,2,0,2,6,kept,AI SaaS for debt settlement; 3 people
+rocketsdr,RocketSDR,yc,pass,1,2,2,0,2,7,kept,AI sales outreach; founding engineer Go/React
+shortloop,ShortLoop,yc,pass,0,1,2,0,2,5,kept,Voice AI for auto dealers
+superkalam,SuperKalam,yc,pass,2,2,1,0,2,7,kept,AI edtech; TypeScript/Node/React Native
+tsenta,Tsenta,yc,"pass (SF HQ, Bengaluru roles)",2,2,2,2,1,9,kept,AI job-application agent; TS/Next.js design engineer
+getcrux,GetCrux,yc,"pass (SF HQ, Bengaluru roles)",1,2,2,0,1,6,kept,Founding engineers in Bengaluru
+aiprise,AiPrise,yc,"pass (SF HQ, Bengaluru roles)",1,2,0,2,1,6,kept,Compliance infra; many Bengaluru eng roles
+cekura-ai,Cekura,yc,"pass (SF HQ, Bengaluru roles)",0,2,2,2,1,7,kept,Voice-agent testing; Bengaluru MTS role
+kalpa-labs,Kalpa Labs,yc,"pass (SF HQ, Bengaluru roles)",0,1,2,2,1,6,kept,Speech models; founding ML infra role in Bengaluru
+rowboat-labs,Rowboat Labs,yc,pass,2,2,2,1,2,9,kept,Open-source TS AI coworker; 3 people
+100x,100x,yc,pass,0,2,2,1,2,7,kept,No-code AI agents; 3 people
+xpay,xPay,yc,pass,0,2,2,1,2,7,kept,Billing/payments for SaaS; 3 people
+drdroid,DrDroid,yc,pass,1,2,2,0,2,7,kept,Production debugging dev tool
+dodo-payments,Dodo Payments,own site + news,pass,2,2,1,1,2,8,kept,Payments infra for SaaS; TS SDKs; pre-seed 2025
+keploy,Keploy,own site,pass,2,2,1,0,2,7,kept,Open-source API testing; MERN/Next.js roles
+tagmango,TagMango,yc,pass,0,1,1,0,1,3,dropped,"Score 3: creator monetisation, no stack or hiring signal"
+explorex,Explorex,yc,pass,0,0,1,0,2,3,dropped,"Score 3: restaurant marketplace, Angular/Java/Flutter stack"
+material-depot,Material Depot,yc,pass,0,0,0,0,2,2,dropped,"Score 2: home-decor commerce, no engineering roles listed"
+slidely-ai,Slidely AI,yc,pass,0,2,2,1,2,7,dropped,"Dropped: CTO bio on page names a different company (Tersho), could not resolve"
+bharatx,BharatX,yc,fail: acquired,0,2,1,0,2,5,dropped,Acquired (tech sold to Flipkart)
+dyte,Dyte,yc,fail: acquired,0,2,1,0,2,5,dropped,Acquired
+requestly,Requestly,yc,fail: acquired,2,2,1,0,1,6,dropped,Joined BrowserStack 2025
+deepsource,DeepSource,yc,"fail: founded 2018, acquired",0,2,1,0,1,4,dropped,Founded 2018; joining Harness
+functionup-fanplay,FunctionUp,yc,fail: acquired,0,2,1,0,2,5,dropped,Acquired
+emergent,Emergent,yc,fail: Series C,0,2,0,2,1,5,dropped,Series C unicorn (Jul 2026)
+giga-ml,Giga,yc,"fail: US HQ, $61M raised",0,2,0,2,0,4,dropped,San Francisco team and roles
+pibit-ai,Pibit.ai,yc,fail: 200 people,0,1,0,2,1,4,dropped,Too large
+advantage-club,Advantage Club,yc,fail: founded 2016,0,2,0,0,1,3,dropped,"Founded 2016, 220 people"
+bicycle-ai,Bicycle AI,yc,"fail: inactive, 2017",0,1,0,0,2,3,dropped,Inactive
+toolify,Toolify,yc,fail: inactive,0,2,2,0,2,6,dropped,Inactive
+joinsub,JoinSub,yc,fail: inactive,0,1,1,0,1,3,dropped,Inactive
+codeparrot-ai,CodeParrot AI,yc,fail: inactive,0,2,2,0,2,6,dropped,Inactive
+akiflow,Akiflow,yc,fail: not India (Spain),0,2,1,0,0,3,dropped,HQ Spain
+spur,Spur,yc,fail: not India (New York),0,2,1,2,0,5,dropped,No India team on page
+wavelength,Wavelength,yc,fail: not India (SF; India role is a contract),2,2,2,0,1,7,dropped,"US company, India contract role only"
+attack-capital,Attack Capital,yc,"fail: not India (New York), investment platform",0,0,1,0,1,2,dropped,Not a product fit
+sei,Sei AI,yc,fail: not India (New York),0,1,1,0,0,2,dropped,HQ New York
+peakflo,Peakflo,yc,fail: not India (Singapore),0,2,0,0,0,2,dropped,HQ Singapore
+defog-ai,FactIQ (Defog.ai),yc,fail: not India (Singapore),0,2,2,0,0,4,dropped,HQ Singapore
+openbenchmarks,Openbenchmarks,yc,"fail: SF HQ, one founder, mostly SF roles",0,2,2,1,1,6,dropped,India role is remote backend only
+signoz,SigNoz,yc,"fail: page lists San Francisco, no India role on page",1,2,0,1,0,4,dropped,Could not confirm India team from an allowed page
+middleware,Middleware,yc,"fail: page lists San Francisco, no India role on page",0,2,0,0,0,2,dropped,Could not confirm India team
+codeant-ai,CodeAnt AI,yc,"fail: page lists San Francisco, no India role on page",0,2,1,2,0,5,dropped,Could not confirm India team
+agnost-ai,Agnost AI,yc,fail: page lists San Francisco,0,2,2,2,0,6,dropped,No India role on page
+unsiloed-ai,Unsiloed AI,yc,fail: page lists San Francisco,0,2,2,2,0,6,dropped,No India role on page
+pipeshift,Pipeshift,yc,fail: page lists San Francisco,0,2,2,0,0,4,dropped,No India role on page
+efficient-computation-inc,Efficient Computation,yc,pass,0,1,2,2,2,7,dropped,"Dropped: one-line founder bio, nothing to match on"
+solari-ai,Solari AI,yc,fail: one-person company,0,2,1,0,1,4,dropped,Too small to hire
+portkey,Portkey,news,fail: acquired by Palo Alto Networks (2026),2,2,0,2,2,8,dropped,Acquired
+hoppscotch,Hoppscotch,own site,unverified,2,2,1,0,2,7,dropped,About page shows placeholder team names; no real founder list
+plane,Plane,own site,unverified,2,2,0,1,2,7,dropped,About page names no founders
+smallest-ai,Smallest.ai,own site,unverified,0,2,0,1,2,5,dropped,About page names no founders
+peerlist,Peerlist,own site,unverified,2,2,2,0,1,7,dropped,Funding post names founders by first name only
+composio,Composio,own site,unverified,2,2,0,1,0,5,dropped,About page not found

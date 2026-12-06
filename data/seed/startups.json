@@ -1,0 +1,2729 @@
+[
+  {
+    "slug": "adalat-ai",
+    "name": "Adalat AI",
+    "domain": "adalat.ai",
+    "website": "https://adalat.ai",
+    "city": "bengaluru",
+    "sectors": [
+      "ai"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2023,
+    "team_size": "51-200",
+    "tech_stack": [
+      "typescript",
+      "nextjs",
+      "react",
+      "tailwind",
+      "go",
+      "graphql",
+      "postgres"
+    ],
+    "hiring_signal": "Senior Full Stack Engineer (TypeScript, Next.js, Go) and Full Stack Engineer roles, remote in India, on its YC page",
+    "remote_ok": true,
+    "why_me": "Next.js/TypeScript stack, remote-India full-stack roles, AI product used in courts",
+    "generic_email": null,
+    "one_liner": "AI OS transforming courts, accelerating justice",
+    "yc_batch": "Fall 2026",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/adalat-ai",
+        "note": "YC company page (Fall 2026): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Utkarsh Saxena",
+        "role": "Founder/CEO",
+        "is_technical": false,
+        "bio": "Former law clerk at the Supreme Court of India who now leads Adalat AI, which builds AI tools for Indian courtrooms.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Supreme Court of India",
+            "title": "Law Clerk",
+            "source_url": "https://www.ycombinator.com/companies/adalat-ai"
+          },
+          {
+            "kind": "education",
+            "org": "Harvard Law School",
+            "title": "LLM",
+            "source_url": "https://www.ycombinator.com/companies/adalat-ai"
+          },
+          {
+            "kind": "education",
+            "org": "Harvard Kennedy School",
+            "title": "MPA/ID",
+            "source_url": "https://www.ycombinator.com/companies/adalat-ai"
+          },
+          {
+            "kind": "education",
+            "org": "University of Oxford",
+            "title": "PhD",
+            "source_url": "https://www.ycombinator.com/companies/adalat-ai"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/adalat-ai",
+          "x": "https://x.com/utkarsh__saxena"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Arghya Bhattacharya",
+        "role": "Founder/CTO",
+        "is_technical": true,
+        "bio": "ML engineer and NLP researcher who was the first engineer at Enterpret before co-founding Adalat AI as CTO.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Enterpret",
+            "title": "First Engineer",
+            "source_url": "https://www.ycombinator.com/companies/adalat-ai"
+          },
+          {
+            "kind": "work",
+            "org": "Equal",
+            "title": "ML Engineering Lead",
+            "source_url": "https://www.ycombinator.com/companies/adalat-ai"
+          },
+          {
+            "kind": "education",
+            "org": "IIIT Hyderabad",
+            "title": "BTech + MS",
+            "source_url": "https://www.ycombinator.com/companies/adalat-ai"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/adalat-ai",
+          "x": "https://x.com/orgho12"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "algouniversity",
+    "name": "AlgoUniversity",
+    "domain": "algouniversity.com",
+    "website": "https://algouniversity.com",
+    "city": "bengaluru",
+    "sectors": [
+      "edtech",
+      "hr-tech"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2020,
+    "team_size": "11-50",
+    "tech_stack": [
+      "javascript",
+      "react",
+      "python",
+      "django",
+      "aws",
+      "azure"
+    ],
+    "hiring_signal": "Software Engineer (Fullstack/AI) role in Bengaluru on its YC page",
+    "remote_ok": false,
+    "why_me": "Job-focused tech education, close to the campus placements space; React + Python stack",
+    "generic_email": null,
+    "one_liner": "Building Job driven Virtual Tech University for India 🇮🇳",
+    "yc_batch": "Summer 2021",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/algouniversity",
+        "note": "YC company page (Summer 2021): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Manas Kumar Verma",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": null,
+        "experiences": [],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/algouniversity"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Swapnil Daga",
+        "role": "Founder",
+        "is_technical": true,
+        "bio": "Former Apple software engineer and Google SRE intern who runs the teaching infrastructure at AlgoUniversity.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Google",
+            "title": "SRE Intern",
+            "source_url": "https://www.ycombinator.com/companies/algouniversity"
+          },
+          {
+            "kind": "work",
+            "org": "Apple",
+            "title": "Software Engineer",
+            "source_url": "https://www.ycombinator.com/companies/algouniversity"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/algouniversity",
+          "x": "https://x.com/iamstg"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "bimaplan",
+    "name": "Bimaplan",
+    "domain": "bimaplan.co",
+    "website": "https://www.bimaplan.co",
+    "city": "bengaluru",
+    "sectors": [
+      "fintech"
+    ],
+    "stage": "seed",
+    "stage_basis": "named_round: pre-Series A round (2021 headline on YC page)",
+    "founded_year": 2020,
+    "team_size": "11-50",
+    "tech_stack": [],
+    "hiring_signal": null,
+    "remote_ok": false,
+    "why_me": "Insurance for lower-income Indians; fintech domain, small Bengaluru team",
+    "generic_email": null,
+    "one_liner": "Affordable insurance for the next billion Indians",
+    "yc_batch": "Winter 2021",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/bimaplan",
+        "note": "YC company page (Winter 2021): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Vikul Goyal",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "Second-time founder whose earlier startup Carcrew was acquired by TVS; previously an investor at Bessemer Venture Partners.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Carcrew",
+            "title": "Founder",
+            "source_url": "https://www.ycombinator.com/companies/bimaplan"
+          },
+          {
+            "kind": "work",
+            "org": "Bessemer Venture Partners",
+            "title": "Investment Professional",
+            "source_url": "https://www.ycombinator.com/companies/bimaplan"
+          },
+          {
+            "kind": "work",
+            "org": "GSF Accelerator",
+            "title": "Investment Professional",
+            "source_url": "https://www.ycombinator.com/companies/bimaplan"
+          },
+          {
+            "kind": "education",
+            "org": "Harvard Business School",
+            "title": "MBA",
+            "source_url": "https://www.ycombinator.com/companies/bimaplan"
+          },
+          {
+            "kind": "education",
+            "org": "IIT Guwahati",
+            "title": "Undergraduate, Mechanical Engineering",
+            "source_url": "https://www.ycombinator.com/companies/bimaplan"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/bimaplan",
+          "x": "https://x.com/GoyalVikul"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "bolna-ai",
+    "name": "Bolna AI",
+    "domain": "bolna.ai",
+    "website": "https://bolna.ai",
+    "city": "bengaluru",
+    "sectors": [
+      "ai",
+      "devtools",
+      "b2b-saas"
+    ],
+    "stage": "seed",
+    "stage_basis": "named_round: $6.3M seed (TechCrunch, Jan 2026)",
+    "founded_year": null,
+    "team_size": "11-50",
+    "tech_stack": [
+      "typescript",
+      "python",
+      "go"
+    ],
+    "hiring_signal": "Hiring forward-deployed engineers every month (TechCrunch, Jan 2026)",
+    "remote_ok": false,
+    "why_me": "Voice AI infrastructure for India with open-source TypeScript/Python repos; fresh seed round",
+    "generic_email": null,
+    "one_liner": "Voice AI to enable India's next billion",
+    "yc_batch": "Fall 2025",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/bolna-ai",
+        "note": "YC company page (Fall 2025): founders, location, founding year, team size, jobs"
+      },
+      {
+        "url": "https://techcrunch.com/2026/01/20/bolna-nabs-6-3-million-from-general-catalyst-for-its-india-focused-voice-orchestration-platform/",
+        "note": "Seed round and hiring"
+      },
+      {
+        "url": "https://github.com/bolna-ai",
+        "note": "Public repos (stack)"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Maitreya Wagh",
+        "role": "Founder/CEO",
+        "is_technical": false,
+        "bio": "Engineer turned consultant who now leads Bolna, a voice AI orchestration platform for India.",
+        "experiences": [],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/bolna-ai",
+          "x": "https://x.com/maitreya_wagh"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Prateek Sachan",
+        "role": "Founder/CTO",
+        "is_technical": true,
+        "bio": "CTO building Bolna's voice API platform after engineering work at Zomato, Tata 1MG, BrowserStack and Atlassian.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Zomato",
+            "source_url": "https://www.ycombinator.com/companies/bolna-ai"
+          },
+          {
+            "kind": "work",
+            "org": "Tata 1MG",
+            "source_url": "https://www.ycombinator.com/companies/bolna-ai"
+          },
+          {
+            "kind": "work",
+            "org": "BrowserStack",
+            "source_url": "https://www.ycombinator.com/companies/bolna-ai"
+          },
+          {
+            "kind": "work",
+            "org": "Atlassian",
+            "source_url": "https://www.ycombinator.com/companies/bolna-ai"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/bolna-ai",
+          "x": "https://x.com/xan_ps"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "cardboard",
+    "name": "Cardboard",
+    "domain": "cardboard.ai",
+    "website": "https://cardboard.ai",
+    "city": "bengaluru",
+    "sectors": [
+      "ai",
+      "media"
+    ],
+    "stage": "pre-seed",
+    "stage_basis": "yc_standard_deal: W26 batch, 8 people, no later round on page",
+    "founded_year": 2025,
+    "team_size": "1-10",
+    "tech_stack": [],
+    "hiring_signal": "Founding Design Engineer, Fullstack Engineer and Backend Engineer roles in Bengaluru on its YC page",
+    "remote_ok": false,
+    "why_me": "AI video editor at W26 stage hiring a founding design engineer and full-stack engineers in Bengaluru",
+    "generic_email": null,
+    "one_liner": "AI video editor (raw footage into finished videos)",
+    "yc_batch": "Winter 2026",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/cardboard",
+        "note": "YC company page (Winter 2026): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Saksham Aggarwal",
+        "role": "Founder/CEO",
+        "is_technical": true,
+        "bio": "BITS Pilani CS graduate who built AI products at Iterate AI and was the first engineer at PYOR.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "BITS Pilani",
+            "title": "CS",
+            "source_url": "https://www.ycombinator.com/companies/cardboard"
+          },
+          {
+            "kind": "work",
+            "org": "Iterate AI",
+            "source_url": "https://www.ycombinator.com/companies/cardboard"
+          },
+          {
+            "kind": "work",
+            "org": "PYOR",
+            "title": "First Engineer",
+            "source_url": "https://www.ycombinator.com/companies/cardboard"
+          },
+          {
+            "kind": "work",
+            "org": "Flint",
+            "title": "Growth",
+            "source_url": "https://www.ycombinator.com/companies/cardboard"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/cardboard",
+          "x": "https://x.com/sxmawl"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Ishan Sharma",
+        "role": "Founder/CTO",
+        "is_technical": true,
+        "bio": "Full-stack engineer who spent about 4.5 years at HackerRank leading 0-to-1 products.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "HackerRank",
+            "source_url": "https://www.ycombinator.com/companies/cardboard"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/cardboard",
+          "x": "https://x.com/ishandeveloper"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "clickpe",
+    "name": "ClickPe",
+    "domain": "clickpe.ai",
+    "website": "https://clickpe.ai",
+    "city": "surat",
+    "sectors": [
+      "fintech"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2022,
+    "team_size": "1-10",
+    "tech_stack": [
+      "go",
+      "python",
+      "postgres",
+      "aws"
+    ],
+    "hiring_signal": "Backend Engineer (Bengaluru) and remote Backend Intern roles on its YC page",
+    "remote_ok": true,
+    "why_me": "Two-person lending-tech team; very early, high ownership",
+    "generic_email": null,
+    "one_liner": "Finance on a Click",
+    "yc_batch": "Winter 2023",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/clickpe",
+        "note": "YC company page (Winter 2023): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Shashwat Shrikhande",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "IIT Kharagpur graduate who worked at ICICI Bank and Lenskart before starting the lending startup.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IIT Kharagpur",
+            "end_year": 2021,
+            "source_url": "https://www.ycombinator.com/companies/clickpe"
+          },
+          {
+            "kind": "work",
+            "org": "ICICI Bank",
+            "source_url": "https://www.ycombinator.com/companies/clickpe"
+          },
+          {
+            "kind": "work",
+            "org": "Lenskart",
+            "source_url": "https://www.ycombinator.com/companies/clickpe"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/clickpe"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Saurabh Gupta",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "Built lending products such as a bank statement analyser during two years at FinBox.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "FinBox",
+            "source_url": "https://www.ycombinator.com/companies/clickpe"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/clickpe"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "clueso",
+    "name": "Clueso",
+    "domain": "clueso.io",
+    "website": "https://clueso.io",
+    "city": "bengaluru",
+    "sectors": [
+      "ai",
+      "b2b-saas"
+    ],
+    "stage": "series-a",
+    "stage_basis": "named_round: $10M Series A (SiliconANGLE, Oct 2026)",
+    "founded_year": 2023,
+    "team_size": "11-50",
+    "tech_stack": [],
+    "hiring_signal": null,
+    "remote_ok": false,
+    "why_me": "AI video and docs for B2B teams; fresh Series A and a growing Bengaluru team",
+    "generic_email": null,
+    "one_liner": "Create beautiful videos & docs for any product or process in minutes",
+    "yc_batch": "Winter 2023",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/clueso",
+        "note": "YC company page (Winter 2023): founders, location, founding year, team size, jobs"
+      },
+      {
+        "url": "https://siliconangle.com/2026/10/13/business-video-automation-startup-clueso-raises-10m-to-kill-off-manual-production-processes/",
+        "note": "Series A, team growth"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Akash Anand",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "CEO of Clueso who earlier built Desklamp, a note-taking app for students, with his co-founders.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Desklamp",
+            "source_url": "https://siliconangle.com/2026/10/13/business-video-automation-startup-clueso-raises-10m-to-kill-off-manual-production-processes/"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/clueso",
+          "x": "https://x.com/realAkashAnand"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Neel Balar",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "IIT Madras engineering design graduate who led a student Hyperloop team and now runs business at Clueso.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IIT Madras",
+            "title": "Engineering Design and Data Science",
+            "source_url": "https://www.ycombinator.com/companies/clueso"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/clueso",
+          "x": "https://x.com/BalarNeel"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Prajwal Prakash",
+        "role": "Founder",
+        "is_technical": true,
+        "bio": "CTO and 2022 IIT Madras CS graduate who interned at Adobe and co-built the Desklamp note-taking app.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IIT Madras",
+            "title": "CS",
+            "end_year": 2022,
+            "source_url": "https://www.ycombinator.com/companies/clueso"
+          },
+          {
+            "kind": "work",
+            "org": "Adobe",
+            "title": "AI Intern",
+            "source_url": "https://www.ycombinator.com/companies/clueso"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/clueso"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "fampay",
+    "name": "FamPay",
+    "domain": "fampay.in",
+    "website": "https://fampay.in",
+    "city": "bengaluru",
+    "sectors": [
+      "fintech",
+      "consumer"
+    ],
+    "stage": "series-a",
+    "stage_basis": "named_round: $38M Series A (TechCrunch, 2021)",
+    "founded_year": 2019,
+    "team_size": "11-50",
+    "tech_stack": [
+      "python",
+      "django",
+      "aws",
+      "linux"
+    ],
+    "hiring_signal": "Site Reliability Engineer role on its YC page",
+    "remote_ok": false,
+    "why_me": "Teen payments app at scale; fintech domain in Bengaluru",
+    "generic_email": null,
+    "one_liner": "India’s first neobank for teenagers",
+    "yc_batch": "Summer 2019",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/fampay",
+        "note": "YC company page (Summer 2019): founders, location, founding year, team size, jobs"
+      },
+      {
+        "url": "https://techcrunch.com/2021/06/15/fampay-a-fintech-aimed-at-teens-in-india-raises-38-million/",
+        "note": "Series A, founders' college"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Sambhav Jain",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "Co-founder of FamPay, a payments app for teenagers in India.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IIT Roorkee",
+            "end_year": 2019,
+            "source_url": "https://techcrunch.com/2021/06/15/fampay-a-fintech-aimed-at-teens-in-india-raises-38-million/"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/fampay",
+          "x": "https://x.com/_SambhavJain_"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Kush Taneja",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "Co-founded FamPay at 21 and later stepped back from day-to-day operations after it turned profitable.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IIT Roorkee",
+            "end_year": 2019,
+            "source_url": "https://techcrunch.com/2021/06/15/fampay-a-fintech-aimed-at-teens-in-india-raises-38-million/"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/fampay",
+          "x": "https://x.com/kushxtaneja"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "flatx",
+    "name": "FlatX",
+    "domain": "flatx.co",
+    "website": "https://www.flatx.co",
+    "city": "bengaluru",
+    "sectors": [
+      "consumer",
+      "ai"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2025,
+    "team_size": "1-10",
+    "tech_stack": [],
+    "hiring_signal": null,
+    "remote_ok": false,
+    "why_me": "Two-founder consumer product for young renters; earliest stage",
+    "generic_email": null,
+    "one_liner": "AI-Powered Rental Platform for Urban Renters",
+    "yc_batch": "Summer 2022",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/flatx",
+        "note": "YC company page (Summer 2022): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Vedant Kumar",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "Previously built Shelf, a neobank for flatmate groups, and now builds FlatX for flat and flatmate search.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Shelf",
+            "title": "Founder",
+            "source_url": "https://www.ycombinator.com/companies/flatx"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/flatx",
+          "x": "https://x.com/_VedantKr"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Paras Rajput",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "Co-founded Shelf (YC S22) before starting FlatX, a rental platform for urban India.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Shelf",
+            "title": "Founder",
+            "source_url": "https://www.ycombinator.com/companies/flatx"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/flatx",
+          "x": "https://x.com/paras_rajput_01"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "floworks",
+    "name": "Floworks",
+    "domain": "floworks.ai",
+    "website": "https://floworks.ai",
+    "city": "bengaluru",
+    "sectors": [
+      "ai",
+      "b2b-saas"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2022,
+    "team_size": "11-50",
+    "tech_stack": [],
+    "hiring_signal": null,
+    "remote_ok": false,
+    "why_me": "AI sales agents; B2B SaaS in Bengaluru with an engineering founder",
+    "generic_email": null,
+    "one_liner": "Hire the best AI Sales employees | AI SDR | AI RevOps | AI EA",
+    "yc_batch": "Winter 2023",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/floworks",
+        "note": "YC company page (Winter 2023): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Sarthak Shrivastava",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "Two-time founder who built business lines at Indian startups across e-commerce, logistics and finance.",
+        "experiences": [],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/floworks",
+          "x": "https://x.com/sarthaks92"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Sudipta Biswas",
+        "role": "Founder",
+        "is_technical": true,
+        "bio": "IIT Kharagpur graduate who started at Goldman Sachs and built tax-filing products at Cleartax.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IIT Kharagpur",
+            "source_url": "https://www.ycombinator.com/companies/floworks"
+          },
+          {
+            "kind": "work",
+            "org": "Goldman Sachs",
+            "title": "Quantitative Strat",
+            "source_url": "https://www.ycombinator.com/companies/floworks"
+          },
+          {
+            "kind": "work",
+            "org": "Engphile Labs",
+            "title": "Founder",
+            "source_url": "https://www.ycombinator.com/companies/floworks"
+          },
+          {
+            "kind": "work",
+            "org": "Cleartax",
+            "source_url": "https://www.ycombinator.com/companies/floworks"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/floworks"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "frekil",
+    "name": "Frekil",
+    "domain": "frekil.com",
+    "website": "https://www.frekil.com",
+    "city": "bengaluru",
+    "sectors": [
+      "healthtech",
+      "ai"
+    ],
+    "stage": "pre-seed",
+    "stage_basis": "yc_standard_deal: Spring 2025 batch, 2 people, no later round on page",
+    "founded_year": 2025,
+    "team_size": "1-10",
+    "tech_stack": [],
+    "hiring_signal": null,
+    "remote_ok": false,
+    "why_me": "Two engineers from IIT Bombay building healthcare AI; earliest stage",
+    "generic_email": null,
+    "one_liner": "RWE Generation in minutes",
+    "yc_batch": "Spring 2025",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/frekil",
+        "note": "YC company page (Spring 2025): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Nikhil Tiwari",
+        "role": "Founder/CEO",
+        "is_technical": true,
+        "bio": "IIT Bombay graduate and former software engineer at Stripe and Amazon.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IIT Bombay",
+            "source_url": "https://www.ycombinator.com/companies/frekil"
+          },
+          {
+            "kind": "work",
+            "org": "Stripe",
+            "title": "Software Engineer",
+            "source_url": "https://www.ycombinator.com/companies/frekil"
+          },
+          {
+            "kind": "work",
+            "org": "Amazon",
+            "title": "Software Engineer",
+            "source_url": "https://www.ycombinator.com/companies/frekil"
+          },
+          {
+            "kind": "work",
+            "org": "Marsh & McLennan",
+            "title": "Software Engineer",
+            "source_url": "https://www.ycombinator.com/companies/frekil"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/frekil"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Shivesh Gupta",
+        "role": "Founder/CTO",
+        "is_technical": true,
+        "bio": "Recent IIT Bombay graduate who worked as a systems software engineer at Sony in Japan.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IIT Bombay",
+            "source_url": "https://www.ycombinator.com/companies/frekil"
+          },
+          {
+            "kind": "work",
+            "org": "Sony",
+            "title": "Systems Software Engineer",
+            "source_url": "https://www.ycombinator.com/companies/frekil"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/frekil"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "gosats",
+    "name": "GoSats",
+    "domain": "gosats.io",
+    "website": "https://gosats.io",
+    "city": "bengaluru",
+    "sectors": [
+      "fintech",
+      "consumer",
+      "web3"
+    ],
+    "stage": "series-a",
+    "stage_basis": "named_round: $5M Series A (YourStory headline on YC page, Apr 2026)",
+    "founded_year": 2021,
+    "team_size": "11-50",
+    "tech_stack": [
+      "nodejs",
+      "react-native",
+      "python",
+      "aws",
+      "kubernetes"
+    ],
+    "hiring_signal": "Senior Software Engineer (Full-Stack, Node.js/React Native) and Backend Engineer roles in Bengaluru on its YC page",
+    "remote_ok": false,
+    "why_me": "Node.js + React Native full-stack roles, fintech rewards, Series A in 2026",
+    "generic_email": null,
+    "one_liner": "GoSats helps you earn free bitcoin when you shop in India.",
+    "yc_batch": "Winter 2022",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/gosats",
+        "note": "YC company page (Winter 2022): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Mohammed Roshan",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": null,
+        "experiences": [],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/gosats",
+          "x": "https://x.com/roshanaslam21"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Roshni Aslam",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": null,
+        "experiences": [],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/gosats",
+          "x": "https://x.com/withRoshniAslam"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "heysol",
+    "name": "CORE",
+    "domain": "getcore.me",
+    "website": "https://getcore.me",
+    "city": "bengaluru",
+    "sectors": [
+      "ai",
+      "devtools"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2025,
+    "team_size": "1-10",
+    "tech_stack": [
+      "typescript",
+      "javascript"
+    ],
+    "hiring_signal": null,
+    "remote_ok": false,
+    "why_me": "Open-source TypeScript AI assistant with a three-person team",
+    "generic_email": null,
+    "one_liner": "Your AI butler that understands you really well and proactively acts…",
+    "yc_batch": "Summer 2023",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/heysol",
+        "note": "YC company page (Summer 2023): founders, location, founding year, team size, jobs"
+      },
+      {
+        "url": "https://github.com/RedPlanetHQ",
+        "note": "Public repos (stack)"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Manik Aggarwal",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "Former senior product manager at Velocity and data scientist at American Express.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Velocity",
+            "title": "Senior Product Manager",
+            "source_url": "https://www.ycombinator.com/companies/heysol"
+          },
+          {
+            "kind": "work",
+            "org": "American Express",
+            "title": "Data Scientist",
+            "source_url": "https://www.ycombinator.com/companies/heysol"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/heysol"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Manoj Koncha",
+        "role": "Founder",
+        "is_technical": true,
+        "bio": "Engineering leader who ran data and backend teams at Velocity and Emtropy Labs.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Velocity",
+            "title": "Engineering Lead",
+            "source_url": "https://www.ycombinator.com/companies/heysol"
+          },
+          {
+            "kind": "work",
+            "org": "Emtropy Labs",
+            "title": "Engineering Lead",
+            "source_url": "https://www.ycombinator.com/companies/heysol"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/heysol"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "infinity",
+    "name": "Infinity",
+    "domain": "infinityapp.in",
+    "website": "https://www.infinityapp.in",
+    "city": "bengaluru",
+    "sectors": [
+      "fintech",
+      "b2b-saas"
+    ],
+    "stage": "pre-seed",
+    "stage_basis": "named_round: $1.9M pre-seed (YourStory headline on YC page, Feb 2025)",
+    "founded_year": 2023,
+    "team_size": "11-50",
+    "tech_stack": [
+      "java",
+      "aws"
+    ],
+    "hiring_signal": "Software Engineer (Backend) role in Bengaluru on its YC page",
+    "remote_ok": false,
+    "why_me": "Cross-border business banking; fintech infra with a technical co-founder",
+    "generic_email": null,
+    "one_liner": "Business banking for cross-border SMBs & Startups",
+    "yc_batch": "Winter 2024",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/infinity",
+        "note": "YC company page (Winter 2024): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Sourav Choraria",
+        "role": "Founder/CEO",
+        "is_technical": false,
+        "bio": "Former head of growth at Paytm Money who earlier co-founded ClinMD.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "ClinMD",
+            "title": "Co-founder",
+            "source_url": "https://www.ycombinator.com/companies/infinity"
+          },
+          {
+            "kind": "work",
+            "org": "Paytm Money",
+            "title": "Head of Growth",
+            "source_url": "https://www.ycombinator.com/companies/infinity"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/infinity"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Sidharth Choraria",
+        "role": "Founder/CTO",
+        "is_technical": true,
+        "bio": "Former Amazon engineer and PM who was a founding engineer at Paytm Travel.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Amazon",
+            "title": "Engineer and Product Manager",
+            "source_url": "https://www.ycombinator.com/companies/infinity"
+          },
+          {
+            "kind": "work",
+            "org": "Paytm Travel",
+            "title": "Founding Engineer",
+            "source_url": "https://www.ycombinator.com/companies/infinity"
+          },
+          {
+            "kind": "work",
+            "org": "MakeMyTrip",
+            "title": "Platform Engineer",
+            "source_url": "https://www.ycombinator.com/companies/infinity"
+          },
+          {
+            "kind": "education",
+            "org": "Birla Institute of Technology",
+            "title": "CS",
+            "source_url": "https://www.ycombinator.com/companies/infinity"
+          },
+          {
+            "kind": "education",
+            "org": "Indian School of Business",
+            "title": "MBA, Finance",
+            "source_url": "https://www.ycombinator.com/companies/infinity"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/infinity",
+          "x": "https://x.com/sidharth9932"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "lab0",
+    "name": "Lab0",
+    "domain": "lab0.ai",
+    "website": "https://lab0.ai",
+    "city": "bengaluru",
+    "sectors": [
+      "ai",
+      "b2b-saas"
+    ],
+    "stage": "pre-seed",
+    "stage_basis": "yc_standard_deal: Spring 2026 batch, 10 people, no later round on page",
+    "founded_year": 2026,
+    "team_size": "1-10",
+    "tech_stack": [
+      "javascript",
+      "python"
+    ],
+    "hiring_signal": "Member of Technical Staff and Forward Deployed Engineer roles in Bengaluru on its YC page",
+    "remote_ok": false,
+    "why_me": "Agent harness for ERP work; hiring early engineers in Bengaluru",
+    "generic_email": null,
+    "one_liner": "Agent harness for ERP implementations",
+    "yc_batch": "Spring 2026",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/lab0",
+        "note": "YC company page (Spring 2026): founders, location, founding year, team size, jobs"
+      },
+      {
+        "url": "https://github.com/lab0-ai",
+        "note": "Public repos (stack)"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Onkar Borade",
+        "role": "Founder/CEO",
+        "is_technical": false,
+        "bio": "IIT Bombay CSE graduate leading Lab0, which productises enterprise software services.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IIT Bombay",
+            "title": "CSE",
+            "source_url": "https://www.ycombinator.com/companies/lab0"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/lab0",
+          "x": "https://x.com/onkar_borade_10"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Lakshya Gupta",
+        "role": "Founder/CTO",
+        "is_technical": true,
+        "bio": "CTO who was a founding engineer at Emergent (YC S24) and studied CS at IIT Bombay.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Emergent",
+            "title": "Founding Engineer",
+            "source_url": "https://www.ycombinator.com/companies/lab0"
+          },
+          {
+            "kind": "education",
+            "org": "IIT Bombay",
+            "title": "CS",
+            "source_url": "https://www.ycombinator.com/companies/lab0"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/lab0",
+          "x": "https://x.com/tokenaware"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Sujay Srivastava",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "IIT Madras graduate working on faster enterprise software implementation at Lab0.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IIT Madras",
+            "title": "Quantum Computing",
+            "source_url": "https://www.ycombinator.com/companies/lab0"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/lab0",
+          "x": "https://x.com/SujaySriv"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "optifye-ai",
+    "name": "Optifye.ai",
+    "domain": "optifye.ai",
+    "website": "https://www.optifye.ai",
+    "city": "delhi",
+    "sectors": [
+      "ai"
+    ],
+    "stage": "pre-seed",
+    "stage_basis": "yc_standard_deal: W25 batch, 12 people, no later round on page",
+    "founded_year": 2024,
+    "team_size": "11-50",
+    "tech_stack": [
+      "postgres",
+      "docker",
+      "kubernetes",
+      "aws",
+      "machine-learning"
+    ],
+    "hiring_signal": "Founding Engineer roles in New Delhi and Gurugram on its YC page",
+    "remote_ok": false,
+    "why_me": "Founding engineer roles at a small computer-vision startup",
+    "generic_email": null,
+    "one_liner": "AI cameras for workforce monitoring",
+    "yc_batch": "Winter 2025",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/optifye-ai",
+        "note": "YC company page (Winter 2025): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Vivaan Baid",
+        "role": "Founder/CEO",
+        "is_technical": true,
+        "bio": "Duke CS and psychology graduate applying computer vision to factory floors.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "Duke University",
+            "title": "Computer Science and Psychology",
+            "source_url": "https://www.ycombinator.com/companies/optifye-ai"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/optifye-ai"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Kushal Mohta",
+        "role": "Founder",
+        "is_technical": true,
+        "bio": "Duke engineering and CS graduate who built line-efficiency systems at a gear manufacturer.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "Duke University",
+            "title": "BSE Electrical and Computer Engineering, BS Computer Science",
+            "source_url": "https://www.ycombinator.com/companies/optifye-ai"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/optifye-ai"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "paasa",
+    "name": "Paasa",
+    "domain": "paasa.com",
+    "website": "https://paasa.com",
+    "city": "gurugram",
+    "sectors": [
+      "fintech",
+      "consumer"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2024,
+    "team_size": "11-50",
+    "tech_stack": [],
+    "hiring_signal": null,
+    "remote_ok": false,
+    "why_me": "Small consumer fintech team with an engineer CEO",
+    "generic_email": null,
+    "one_liner": "Invest in Global Stocks, ETFs, and Strategies from India",
+    "yc_batch": "Summer 2024",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/paasa",
+        "note": "YC company page (Summer 2024): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Nitish Sahni",
+        "role": "Founder/CEO",
+        "is_technical": true,
+        "bio": "UC Berkeley EECS graduate and former SoFi software engineer.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "SoFi",
+            "title": "Software Engineer",
+            "source_url": "https://www.ycombinator.com/companies/paasa"
+          },
+          {
+            "kind": "education",
+            "org": "UC Berkeley",
+            "title": "EECS",
+            "end_year": 2023,
+            "source_url": "https://www.ycombinator.com/companies/paasa"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/paasa",
+          "x": "https://x.com/nitsahn"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Sparsh Sharma",
+        "role": "Founder, Chief Product Officer",
+        "is_technical": false,
+        "bio": "Chief product officer at Paasa.",
+        "experiences": [],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/paasa"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "redapto",
+    "name": "Redapto",
+    "domain": "redapto.com",
+    "website": "https://www.redapto.com",
+    "city": "bengaluru",
+    "sectors": [
+      "ai",
+      "b2b-saas"
+    ],
+    "stage": "pre-seed",
+    "stage_basis": "yc_standard_deal: F25 batch, 7 people, no later round on page",
+    "founded_year": 2025,
+    "team_size": "1-10",
+    "tech_stack": [],
+    "hiring_signal": null,
+    "remote_ok": false,
+    "why_me": "Very small B2B AI team led by a former Coinbase GenAI engineer",
+    "generic_email": null,
+    "one_liner": "Intelligence that moves the world",
+    "yc_batch": "Fall 2025",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/redapto",
+        "note": "YC company page (Fall 2025): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Anirudh Pupneja",
+        "role": "Founder/CTO",
+        "is_technical": true,
+        "bio": "Previously built the generative AI platform at Coinbase.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Coinbase",
+            "source_url": "https://www.ycombinator.com/companies/redapto"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/redapto",
+          "x": "https://x.com/AnirudhPupneja"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "ressl-ai",
+    "name": "Ressl AI",
+    "domain": "ressl.ai",
+    "website": "https://ressl.ai",
+    "city": "bengaluru",
+    "sectors": [
+      "ai",
+      "b2b-saas"
+    ],
+    "stage": "pre-seed",
+    "stage_basis": "yc_standard_deal: W26 batch, 3 people, no later round on page",
+    "founded_year": 2025,
+    "team_size": "1-10",
+    "tech_stack": [],
+    "hiring_signal": null,
+    "remote_ok": false,
+    "why_me": "Three-person agent-training startup; earliest stage",
+    "generic_email": null,
+    "one_liner": "Train, eval and build autonomous agents",
+    "yc_batch": "Winter 2026",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/ressl-ai",
+        "note": "YC company page (Winter 2026): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Arushi Gandhi",
+        "role": "Founder/CEO",
+        "is_technical": false,
+        "bio": "Former Microsoft employee who co-founded Ressl AI.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Microsoft",
+            "source_url": "https://www.ycombinator.com/companies/ressl-ai"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/ressl-ai",
+          "x": "https://x.com/arushi_ressl"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Abhishek E",
+        "role": "Founder/CTO",
+        "is_technical": true,
+        "bio": "IIT Bombay graduate and CTO of Ressl AI.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IIT Bombay",
+            "source_url": "https://www.ycombinator.com/companies/ressl-ai"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/ressl-ai",
+          "x": "https://x.com/AbhishekEswaran"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "retape",
+    "name": "Retape",
+    "domain": "retape.ai",
+    "website": "https://www.retape.ai",
+    "city": "bengaluru",
+    "sectors": [
+      "ai",
+      "fintech",
+      "b2b-saas"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2023,
+    "team_size": "1-10",
+    "tech_stack": [],
+    "hiring_signal": null,
+    "remote_ok": false,
+    "why_me": "Tiny AI SaaS team with engineering founders from BITS and IIT Bombay",
+    "generic_email": null,
+    "one_liner": "AI Operating System for Debt Settlement",
+    "yc_batch": "Winter 2023",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/retape",
+        "note": "YC company page (Winter 2023): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Sahil Singla",
+        "role": "Founder",
+        "is_technical": true,
+        "bio": "BITS Pilani CS graduate (2020) who worked at Apple and Salesforce.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "BITS Pilani",
+            "title": "CS",
+            "end_year": 2020,
+            "source_url": "https://www.ycombinator.com/companies/retape"
+          },
+          {
+            "kind": "work",
+            "org": "Apple",
+            "source_url": "https://www.ycombinator.com/companies/retape"
+          },
+          {
+            "kind": "work",
+            "org": "Salesforce",
+            "source_url": "https://www.ycombinator.com/companies/retape"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/retape"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Ankit Goyal",
+        "role": "Founder",
+        "is_technical": true,
+        "bio": "IIT Bombay CSE graduate (2020) who worked at the trading firm Quadeye.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IIT Bombay",
+            "title": "CSE",
+            "end_year": 2020,
+            "source_url": "https://www.ycombinator.com/companies/retape"
+          },
+          {
+            "kind": "work",
+            "org": "Quadeye",
+            "source_url": "https://www.ycombinator.com/companies/retape"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/retape"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Shubham Rana",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "IISc physics and IIM Kozhikode MBA graduate.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IISc",
+            "title": "Physics",
+            "end_year": 2020,
+            "source_url": "https://www.ycombinator.com/companies/retape"
+          },
+          {
+            "kind": "education",
+            "org": "IIM Kozhikode",
+            "title": "MBA",
+            "end_year": 2023,
+            "source_url": "https://www.ycombinator.com/companies/retape"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/retape"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "rocketsdr",
+    "name": "RocketSDR",
+    "domain": "rocketsdr.ai",
+    "website": "https://rocketsdr.ai",
+    "city": "bengaluru",
+    "sectors": [
+      "ai",
+      "b2b-saas"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2020,
+    "team_size": "11-50",
+    "tech_stack": [
+      "go",
+      "react"
+    ],
+    "hiring_signal": "Founding Engineer (Golang/ReactJS) role in Bengaluru on its YC page",
+    "remote_ok": false,
+    "why_me": "Sales outreach AI, close to this project; founding engineer role open",
+    "generic_email": null,
+    "one_liner": "AI Native Sales Outreach Platform",
+    "yc_batch": "Winter 2021",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/rocketsdr",
+        "note": "YC company page (Winter 2021): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Ayush Pateria",
+        "role": "Founder",
+        "is_technical": true,
+        "bio": "Describes himself as a hacker and entrepreneur.",
+        "experiences": [],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/rocketsdr"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Keshav Chouksey",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "Runs growth and operations.",
+        "experiences": [],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/rocketsdr"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "shortloop",
+    "name": "ShortLoop",
+    "domain": "shortloop.dev",
+    "website": "https://shortloop.dev",
+    "city": "bengaluru",
+    "sectors": [
+      "ai",
+      "b2b-saas"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2023,
+    "team_size": "1-10",
+    "tech_stack": [],
+    "hiring_signal": null,
+    "remote_ok": false,
+    "why_me": "Small voice-AI team for auto dealers with a technical co-founder",
+    "generic_email": null,
+    "one_liner": "Phone AI that Captures Every Dealership Revenue Opportunity",
+    "yc_batch": "Winter 2023",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/shortloop",
+        "note": "YC company page (Winter 2023): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Vishnu Vinjam",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "CEO of ShortLoop, which automates phone calls for car dealerships.",
+        "experiences": [],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/shortloop",
+          "x": "https://x.com/vishnuvinjam"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Sumit Mulchandani",
+        "role": "Founder",
+        "is_technical": true,
+        "bio": "CTO who earlier built technology for several startups, including a healthtech unicorn.",
+        "experiences": [],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/shortloop",
+          "x": "https://x.com/Sumitb_mdi"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Deepak Thakur",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "Co-founder of ShortLoop.",
+        "experiences": [],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/shortloop"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "superkalam",
+    "name": "SuperKalam",
+    "domain": "superkalam.com",
+    "website": "https://superkalam.com",
+    "city": "bengaluru",
+    "sectors": [
+      "edtech",
+      "ai"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2023,
+    "team_size": "11-50",
+    "tech_stack": [
+      "typescript",
+      "javascript",
+      "nodejs",
+      "express",
+      "react-native",
+      "postgres",
+      "redis",
+      "python",
+      "aws"
+    ],
+    "hiring_signal": "Senior Backend (Fullstack) and React Native engineer roles, plus a remote internship, on its YC page",
+    "remote_ok": true,
+    "why_me": "TypeScript/Node stack, AI edtech for exam prep, CTO from Razorpay's early team",
+    "generic_email": null,
+    "one_liner": "AI-Powered Super Mentor for Test Prep",
+    "yc_batch": "Winter 2023",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/superkalam",
+        "note": "YC company page (Winter 2023): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Vimal Singh Rathore",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "Bootstrapped Coursavy to an exit and was on the founding team at Unacademy.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Coursavy",
+            "title": "Founder",
+            "source_url": "https://www.ycombinator.com/companies/superkalam"
+          },
+          {
+            "kind": "work",
+            "org": "Unacademy",
+            "title": "Founding team, Growth",
+            "source_url": "https://www.ycombinator.com/companies/superkalam"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/superkalam",
+          "x": "https://x.com/vimal8rathore"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Aseem Gupta",
+        "role": "Founder/CTO",
+        "is_technical": true,
+        "bio": "CTO who was in the early engineering team at Razorpay.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Razorpay",
+            "title": "Early engineering team",
+            "source_url": "https://www.ycombinator.com/companies/superkalam"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/superkalam",
+          "x": "https://x.com/aseemgupta_"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "tsenta",
+    "name": "Tsenta",
+    "domain": "tsenta.com",
+    "website": "https://tsenta.com",
+    "city": "bengaluru",
+    "sectors": [
+      "hr-tech",
+      "ai",
+      "consumer"
+    ],
+    "stage": "pre-seed",
+    "stage_basis": "yc_standard_deal: S26 batch, 2 people; headline on page mentions Rs 5 Cr from YC",
+    "founded_year": 2026,
+    "team_size": "1-10",
+    "tech_stack": [
+      "typescript",
+      "nextjs",
+      "react",
+      "react-native",
+      "tailwind",
+      "css",
+      "figma"
+    ],
+    "hiring_signal": "Design Engineer role (TypeScript, Next.js, React, Tailwind) in Bengaluru on its YC page",
+    "remote_ok": false,
+    "why_me": "AI job-application agent (careers space), TS/Next.js stack, two-founder team hiring in Bengaluru",
+    "generic_email": null,
+    "one_liner": "AI career agent that finds matching jobs & applies on your behalf",
+    "yc_batch": "Summer 2026",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/tsenta",
+        "note": "YC company page (Summer 2026): founders, location, founding year, team size, jobs; YC page lists San Francisco; open engineering roles are in Bengaluru"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Agnay Srivastava",
+        "role": "Founder/CEO",
+        "is_technical": true,
+        "bio": "Studied CS and AI at Rose-Hulman and worked at VIAVI, GrapheneAI and Paytm.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "Rose-Hulman Institute of Technology",
+            "title": "CS + AI",
+            "source_url": "https://www.ycombinator.com/companies/tsenta"
+          },
+          {
+            "kind": "work",
+            "org": "VIAVI",
+            "title": "Systems",
+            "source_url": "https://www.ycombinator.com/companies/tsenta"
+          },
+          {
+            "kind": "work",
+            "org": "GrapheneAI",
+            "title": "MLOps",
+            "source_url": "https://www.ycombinator.com/companies/tsenta"
+          },
+          {
+            "kind": "work",
+            "org": "Paytm",
+            "title": "Software Engineer",
+            "source_url": "https://www.ycombinator.com/companies/tsenta"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/tsenta",
+          "x": "https://x.com/AgnaySrivastava"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Pulkit Gupta",
+        "role": "Founder/CTO",
+        "is_technical": true,
+        "bio": "Studied CS at Rose-Hulman and worked as a full-stack engineer at RelateXR and Multibhashi.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "Rose-Hulman Institute of Technology",
+            "title": "CS",
+            "source_url": "https://www.ycombinator.com/companies/tsenta"
+          },
+          {
+            "kind": "work",
+            "org": "RelateXR",
+            "title": "Full Stack",
+            "source_url": "https://www.ycombinator.com/companies/tsenta"
+          },
+          {
+            "kind": "work",
+            "org": "Dexter Capital",
+            "source_url": "https://www.ycombinator.com/companies/tsenta"
+          },
+          {
+            "kind": "work",
+            "org": "Multibhashi",
+            "source_url": "https://www.ycombinator.com/companies/tsenta"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/tsenta",
+          "x": "https://x.com/pulkit_gupta2"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "getcrux",
+    "name": "GetCrux",
+    "domain": "getcrux.ai",
+    "website": "https://getcrux.ai",
+    "city": "bengaluru",
+    "sectors": [
+      "ai",
+      "b2b-saas",
+      "data"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2022,
+    "team_size": "1-10",
+    "tech_stack": [
+      "python",
+      "django",
+      "aws",
+      "gcp",
+      "redis"
+    ],
+    "hiring_signal": "Three Founding Engineer roles (full stack, backend) in Bengaluru on its YC page",
+    "remote_ok": false,
+    "why_me": "Founding engineer roles in Bengaluru at an AI analytics startup",
+    "generic_email": null,
+    "one_liner": "AI Creative Strategist",
+    "yc_batch": "Winter 2024",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/getcrux",
+        "note": "YC company page (Winter 2024): founders, location, founding year, team size, jobs; YC page lists San Francisco; founding engineer roles are in Bengaluru"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Himank Jain",
+        "role": "Founder/CEO",
+        "is_technical": true,
+        "bio": "IIT Bombay graduate and former ML engineer at J&J, now CEO of GetCrux.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "J&J",
+            "title": "ML Engineer",
+            "source_url": "https://www.ycombinator.com/companies/getcrux"
+          },
+          {
+            "kind": "work",
+            "org": "PwC",
+            "title": "Data Consultant",
+            "source_url": "https://www.ycombinator.com/companies/getcrux"
+          },
+          {
+            "kind": "education",
+            "org": "IIT Bombay",
+            "source_url": "https://www.ycombinator.com/companies/getcrux"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/getcrux",
+          "x": "https://x.com/Himank_jain1"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Atharva Padhye",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "IIT Bombay graduate who turned down a Bain offer and worked on risk analytics at Citibank.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IIT Bombay",
+            "title": "Renewable Energy Engineering",
+            "source_url": "https://www.ycombinator.com/companies/getcrux"
+          },
+          {
+            "kind": "work",
+            "org": "Citibank",
+            "title": "Risk Analytics",
+            "source_url": "https://www.ycombinator.com/companies/getcrux"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/getcrux",
+          "x": "https://x.com/almostpaddy"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Prabhat Singh",
+        "role": "Founder/CTO",
+        "is_technical": true,
+        "bio": "IIT Bombay graduate and CTO of GetCrux.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IIT Bombay",
+            "title": "Bachelor's",
+            "source_url": "https://www.ycombinator.com/companies/getcrux"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/getcrux"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "aiprise",
+    "name": "AiPrise",
+    "domain": "aiprise.com",
+    "website": "https://aiprise.com",
+    "city": "bengaluru",
+    "sectors": [
+      "fintech",
+      "b2b-saas",
+      "ai"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2022,
+    "team_size": "51-200",
+    "tech_stack": [],
+    "hiring_signal": "Several Software Engineer I-III, frontend and full-stack roles in Bengaluru on its YC page",
+    "remote_ok": false,
+    "why_me": "Compliance infrastructure for fintechs with a large Bengaluru engineering team",
+    "generic_email": null,
+    "one_liner": "AI-powered Global Compliance Platform",
+    "yc_batch": "Summer 2022",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/aiprise",
+        "note": "YC company page (Summer 2022): founders, location, founding year, team size, jobs; YC page lists San Francisco; most engineering roles are in Bengaluru"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Chaitanya Sarda",
+        "role": "Founder/CEO",
+        "is_technical": false,
+        "bio": "Previously led spam protection and Caller ID work at Google.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Google",
+            "source_url": "https://www.ycombinator.com/companies/aiprise"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/aiprise",
+          "x": "https://x.com/sardachaitanya"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Rushabh Shah",
+        "role": "Founder/Co-CEO",
+        "is_technical": false,
+        "bio": null,
+        "experiences": [],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/aiprise"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "cekura-ai",
+    "name": "Cekura",
+    "domain": "cekura.ai",
+    "website": "https://www.cekura.ai",
+    "city": "bengaluru",
+    "sectors": [
+      "ai",
+      "devtools"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2024,
+    "team_size": "11-50",
+    "tech_stack": [],
+    "hiring_signal": "Member of Technical Staff role in Bengaluru (in person) on its YC page",
+    "remote_ok": false,
+    "why_me": "Testing and observability for voice AI agents; dev-tools domain with a Bengaluru team",
+    "generic_email": null,
+    "one_liner": "Voice AI and Chat AI agents: Testing and Observability",
+    "yc_batch": "Fall 2024",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/cekura-ai",
+        "note": "YC company page (Fall 2024): founders, location, founding year, team size, jobs; YC page lists San Francisco; it has a Bengaluru engineering role"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Tarush Agarwal",
+        "role": "Founder/CEO",
+        "is_technical": true,
+        "bio": "IIT Bombay CS graduate who built low-latency systems in quant finance.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IIT Bombay",
+            "title": "Computer Science and Statistics",
+            "source_url": "https://www.ycombinator.com/companies/cekura-ai"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/cekura-ai",
+          "x": "https://x.com/tarush_agarwal_"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Shashij Gupta",
+        "role": "Founder/CTO",
+        "is_technical": true,
+        "bio": "IIT Bombay CS graduate who did NLP research at Google Research before co-founding Cekura.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IIT Bombay",
+            "title": "Computer Science",
+            "source_url": "https://www.ycombinator.com/companies/cekura-ai"
+          },
+          {
+            "kind": "work",
+            "org": "Google Research",
+            "title": "Research",
+            "source_url": "https://www.ycombinator.com/companies/cekura-ai"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/cekura-ai",
+          "x": "https://x.com/Shashijgupta"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Sidhant Kabra",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "IIT Bombay graduate with a consulting background who is president of Cekura.",
+        "experiences": [
+          {
+            "kind": "education",
+            "org": "IIT Bombay",
+            "source_url": "https://www.ycombinator.com/companies/cekura-ai"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/cekura-ai",
+          "x": "https://x.com/kabra_sidhant"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "kalpa-labs",
+    "name": "Kalpa Labs",
+    "domain": "kalpalabs.ai",
+    "website": "https://kalpalabs.ai",
+    "city": "bengaluru",
+    "sectors": [
+      "ai"
+    ],
+    "stage": "pre-seed",
+    "stage_basis": "yc_standard_deal: F25 batch, 3 people, no later round on page",
+    "founded_year": 2025,
+    "team_size": "1-10",
+    "tech_stack": [
+      "python",
+      "machine-learning"
+    ],
+    "hiring_signal": "Founding ML Infrastructure Engineer role in Bengaluru on its YC page",
+    "remote_ok": false,
+    "why_me": "Speech-model research startup with a founding infra role in Bengaluru",
+    "generic_email": null,
+    "one_liner": "Scaling Generalist Speech models",
+    "yc_batch": "Fall 2025",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/kalpa-labs",
+        "note": "YC company page (Fall 2025): founders, location, founding year, team size, jobs; YC page lists San Francisco; it has a Bengaluru founding engineer role"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Prashant Shishodia",
+        "role": "Founder/CEO",
+        "is_technical": true,
+        "bio": "Previously led full-stack ML work at Google.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Google",
+            "source_url": "https://www.ycombinator.com/companies/kalpa-labs"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/kalpa-labs",
+          "x": "https://x.com/pshishodiaa"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Gautam Jha",
+        "role": "Founder/CTO",
+        "is_technical": true,
+        "bio": "Engineer who built very low-latency software at trading firms.",
+        "experiences": [],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/kalpa-labs",
+          "x": "https://x.com/gautam_jha_37"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "rowboat-labs",
+    "name": "Rowboat Labs",
+    "domain": "rowboatlabs.com",
+    "website": "https://www.rowboatlabs.com",
+    "city": "bengaluru",
+    "sectors": [
+      "ai",
+      "b2b-saas"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2024,
+    "team_size": "1-10",
+    "tech_stack": [
+      "typescript",
+      "python"
+    ],
+    "hiring_signal": null,
+    "remote_ok": false,
+    "why_me": "Open-source TypeScript AI coworker; three-person team",
+    "generic_email": null,
+    "one_liner": "Open-source AI coworker with memory",
+    "yc_batch": "Summer 2024",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/rowboat-labs",
+        "note": "YC company page (Summer 2024): founders, location, founding year, team size, jobs"
+      },
+      {
+        "url": "https://github.com/rowboatlabs",
+        "note": "Public repos (stack), linked from the YC page"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Arjun Maheswaran",
+        "role": "Founder/CEO",
+        "is_technical": false,
+        "bio": "Co-founded Agara AI, which Coinbase acquired, and worked at Twitter.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Agara AI",
+            "title": "Co-founder",
+            "source_url": "https://www.ycombinator.com/companies/rowboat-labs"
+          },
+          {
+            "kind": "work",
+            "org": "Twitter",
+            "source_url": "https://www.ycombinator.com/companies/rowboat-labs"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/rowboat-labs",
+          "x": "https://x.com/segmenta"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Ramnique Singh",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "Co-founder of Rowboat Labs working on LLMs for customer experience.",
+        "experiences": [],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/rowboat-labs"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "100x",
+    "name": "100x",
+    "domain": "100x.bot",
+    "website": "https://100x.bot",
+    "city": "bengaluru",
+    "sectors": [
+      "ai",
+      "b2b-saas"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2024,
+    "team_size": "1-10",
+    "tech_stack": [],
+    "hiring_signal": null,
+    "remote_ok": false,
+    "why_me": "No-code AI agents and browser automation; three-person team",
+    "generic_email": null,
+    "one_liner": "Create, Share, and Monetize AI Agents",
+    "yc_batch": "Summer 2022",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/100x",
+        "note": "YC company page (Summer 2022): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Shardul Lavekar",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "Serial founder whose AuthMe was acquired by Airtel; led AI products at Airtel X Labs.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "AuthMe",
+            "title": "Founder",
+            "source_url": "https://www.ycombinator.com/companies/100x"
+          },
+          {
+            "kind": "work",
+            "org": "Unlogged",
+            "title": "Co-founder",
+            "source_url": "https://www.ycombinator.com/companies/100x"
+          },
+          {
+            "kind": "work",
+            "org": "Airtel X Labs",
+            "title": "AI products lead",
+            "source_url": "https://www.ycombinator.com/companies/100x"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/100x",
+          "x": "https://x.com/shardullavekar"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Parth Mudgal",
+        "role": "Founder",
+        "is_technical": true,
+        "bio": "Co-founded Unlogged (YC S22), which built testing tools for Java developers.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Unlogged",
+            "title": "Co-founder",
+            "source_url": "https://www.ycombinator.com/companies/100x"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/100x",
+          "x": "https://x.com/phparth"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "xpay",
+    "name": "xPay",
+    "domain": "xpaycheckout.com",
+    "website": "https://www.xpaycheckout.com",
+    "city": "bengaluru",
+    "sectors": [
+      "fintech",
+      "b2b-saas"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2024,
+    "team_size": "1-10",
+    "tech_stack": [],
+    "hiring_signal": null,
+    "remote_ok": false,
+    "why_me": "Payments and billing for SaaS businesses; fintech infra with a three-person team",
+    "generic_email": null,
+    "one_liner": "International Billing Ops, Sales Tax and Payments for SaaS businesses",
+    "yc_batch": "Winter 2024",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/xpay",
+        "note": "YC company page (Winter 2024): founders, location, founding year, team size, jobs"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Aniket Gupta",
+        "role": "Founder/CEO",
+        "is_technical": false,
+        "bio": "Earlier started the dev studio DisruptX Labs and a live-streaming platform for musicians.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "DisruptX Labs",
+            "title": "Founder",
+            "source_url": "https://www.ycombinator.com/companies/xpay"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/xpay",
+          "x": "https://x.com/theaniketg"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Rakshit Bansal",
+        "role": "Founder",
+        "is_technical": true,
+        "bio": "Has led tech teams at startups including Observe.AI and Flipkart.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Observe.AI",
+            "source_url": "https://www.ycombinator.com/companies/xpay"
+          },
+          {
+            "kind": "work",
+            "org": "Flipkart",
+            "source_url": "https://www.ycombinator.com/companies/xpay"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/xpay"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "drdroid",
+    "name": "DrDroid",
+    "domain": "drdroid.io",
+    "website": "https://drdroid.io",
+    "city": "bengaluru",
+    "sectors": [
+      "devtools",
+      "ai"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": 2022,
+    "team_size": "1-10",
+    "tech_stack": [
+      "python",
+      "javascript",
+      "typescript"
+    ],
+    "hiring_signal": null,
+    "remote_ok": false,
+    "why_me": "Production debugging tools for engineers; dev-tools domain, small team",
+    "generic_email": null,
+    "one_liner": "Your best friend in production.",
+    "yc_batch": "Winter 2023",
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/drdroid",
+        "note": "YC company page (Winter 2023): founders, location, founding year, team size, jobs"
+      },
+      {
+        "url": "https://github.com/DrDroidLab",
+        "note": "Public repos (stack), linked from the YC page"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Siddarth Jain",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "IIT Delhi electrical engineering graduate and former Accel investor.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Accel",
+            "title": "Investor",
+            "source_url": "https://www.ycombinator.com/companies/drdroid"
+          },
+          {
+            "kind": "work",
+            "org": "Shadowfax",
+            "title": "Data Scientist and Chief of Staff",
+            "source_url": "https://www.ycombinator.com/companies/drdroid"
+          },
+          {
+            "kind": "education",
+            "org": "IIT Delhi",
+            "title": "Electrical Engineering",
+            "source_url": "https://www.ycombinator.com/companies/drdroid"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/drdroid",
+          "x": "https://x.com/TheBengaluruGuy"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Dipesh Mittal",
+        "role": "Founder",
+        "is_technical": true,
+        "bio": "Software engineer with ten years across Shadowfax, Labstreet and PayPal.",
+        "experiences": [
+          {
+            "kind": "work",
+            "org": "Shadowfax",
+            "source_url": "https://www.ycombinator.com/companies/drdroid"
+          },
+          {
+            "kind": "work",
+            "org": "Labstreet",
+            "source_url": "https://www.ycombinator.com/companies/drdroid"
+          },
+          {
+            "kind": "work",
+            "org": "PayPal",
+            "source_url": "https://www.ycombinator.com/companies/drdroid"
+          }
+        ],
+        "public_urls": {
+          "company_page": "https://www.ycombinator.com/companies/drdroid",
+          "x": "https://x.com/dipmetal"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "dodo-payments",
+    "name": "Dodo Payments",
+    "domain": "dodopayments.com",
+    "website": "https://dodopayments.com",
+    "city": "bengaluru",
+    "sectors": [
+      "fintech",
+      "b2b-saas"
+    ],
+    "stage": "pre-seed",
+    "stage_basis": "named_round: $1.1M pre-seed (Indian Startup News, Feb 2025)",
+    "founded_year": 2023,
+    "team_size": null,
+    "tech_stack": [
+      "typescript",
+      "rust",
+      "python",
+      "go"
+    ],
+    "hiring_signal": null,
+    "remote_ok": false,
+    "why_me": "Payments and billing infrastructure for SaaS and AI builders; TypeScript-heavy public SDKs",
+    "generic_email": null,
+    "one_liner": "Payments, billing and merchant-of-record platform for SaaS and AI products",
+    "yc_batch": null,
+    "sources": [
+      {
+        "url": "https://dodopayments.com/about",
+        "note": "Own about page: founders and roles"
+      },
+      {
+        "url": "https://indianstartupnews.com/funding/cross-border-payments-startup-dodo-raises-11-million-in-led-by-antler-9unicorns-8755374",
+        "note": "Funding news: city, founding year, pre-seed round"
+      },
+      {
+        "url": "https://github.com/dodopayments",
+        "note": "Public repos (stack)"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Rishabh Goel",
+        "role": "Founder & CEO",
+        "is_technical": false,
+        "bio": "Co-founded Dodo Payments in 2023 to handle international payments for digital businesses.",
+        "experiences": [],
+        "public_urls": {
+          "company_page": "https://dodopayments.com/about"
+        },
+        "public_email": null
+      },
+      {
+        "full_name": "Ayush Agarwal",
+        "role": "Founder & CPTO",
+        "is_technical": true,
+        "bio": "Co-founder who leads product and technology at Dodo Payments.",
+        "experiences": [],
+        "public_urls": {
+          "company_page": "https://dodopayments.com/about"
+        },
+        "public_email": null
+      }
+    ]
+  },
+  {
+    "slug": "keploy",
+    "name": "Keploy",
+    "domain": "keploy.io",
+    "website": "https://keploy.io",
+    "city": "bengaluru",
+    "sectors": [
+      "devtools",
+      "ai"
+    ],
+    "stage": null,
+    "stage_basis": null,
+    "founded_year": null,
+    "team_size": null,
+    "tech_stack": [
+      "go",
+      "typescript",
+      "javascript",
+      "python",
+      "mongodb",
+      "express",
+      "react",
+      "nodejs",
+      "nextjs"
+    ],
+    "hiring_signal": "SDE I-III, Principal Engineer and a MERN/Next.js developer-relations role in Bangalore on its about page",
+    "remote_ok": false,
+    "why_me": "Open-source API testing tool; dev-tools domain with MERN/Next.js roles in Bangalore",
+    "generic_email": null,
+    "one_liner": "Open-source tool that turns real API traffic into tests and mocks",
+    "yc_batch": null,
+    "sources": [
+      {
+        "url": "https://keploy.io/about",
+        "note": "Own about page: founder, open roles, stack, Bangalore"
+      },
+      {
+        "url": "https://github.com/keploy",
+        "note": "Public repos (stack)"
+      }
+    ],
+    "verified_at": "2026-12-06",
+    "founders": [
+      {
+        "full_name": "Neha Gupta",
+        "role": "Founder",
+        "is_technical": false,
+        "bio": "Founder of Keploy who works directly with its developer-relations team.",
+        "experiences": [],
+        "public_urls": {
+          "company_page": "https://keploy.io/about"
+        },
+        "public_email": null
+      }
+    ]
+  }
+]

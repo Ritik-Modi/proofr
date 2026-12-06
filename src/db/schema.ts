@@ -123,6 +123,10 @@ export const startups = pgTable("startups", {
   city: text("city"),
   sectors: text("sectors").array().notNull().default([]),
   stage: text("stage", { enum: STAGES }),
+  /** How `stage` was decided, e.g. "named_round: $6.3M seed (TechCrunch)". Null when stage is unknown. */
+  stageBasis: text("stage_basis"),
+  /** One-line description of the product, paraphrased or from the YC page. */
+  oneLiner: text("one_liner"),
   foundedYear: integer("founded_year"),
   teamSize: text("team_size"),
   techStack: text("tech_stack").array().notNull().default([]),
