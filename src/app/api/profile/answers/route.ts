@@ -3,6 +3,7 @@
 import { NextResponse } from "next/server";
 import { answersSchema, parseAnswers } from "@/lib/cv";
 import { getProfileState, saveAnswers } from "@/lib/profile/store";
+import { refreshMatches } from "@/lib/people/store";
 import { getOrCreateProfile } from "@/lib/session";
 import { readJson } from "@/lib/http";
 
@@ -11,5 +12,6 @@ export async function POST(request: Request) {
   if ("response" in body) return body.response;
   const profile = await getOrCreateProfile();
   await saveAnswers(profile.id, body.data, parseAnswers(body.data));
+  await refreshMatches(profile.id);
   return NextResponse.json(await getProfileState(profile.id));
 }

@@ -6,6 +6,7 @@ import { z } from "zod";
 import { parseCv } from "@/lib/cv";
 import { CvFileError, MAX_CV_BYTES, extractPdfText } from "@/lib/cv/extract-pdf";
 import { getProfileState, saveCv } from "@/lib/profile/store";
+import { refreshMatches } from "@/lib/people/store";
 import { getOrCreateProfile } from "@/lib/session";
 import { badRequest, readJson } from "@/lib/http";
 
@@ -39,5 +40,6 @@ export async function POST(request: Request) {
   const profile = await getOrCreateProfile();
   const cv = parseCv(text);
   await saveCv(profile, { ...cv, filename });
+  await refreshMatches(profile.id);
   return NextResponse.json(await getProfileState(profile.id));
 }

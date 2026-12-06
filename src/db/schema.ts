@@ -227,6 +227,8 @@ export const matches = pgTable(
     features: jsonb("features").$type<Record<string, number>>().notNull(),
     evidence: jsonb("evidence").$type<Evidence[]>().notNull(),
     reason: text("reason").notNull(),
+    /** The (at most two) evidence items the reason was built from; empty when the neutral fallback was used. */
+    reasonEvidence: jsonb("reason_evidence").$type<Evidence[]>().notNull().default([]),
     computedAt: timestamp("computed_at", { withTimezone: true })
       .notNull()
       .defaultNow(),
