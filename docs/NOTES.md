@@ -66,3 +66,33 @@ Score range 0 to 69.7, median 37. Of the 71 reasons, 69 are built from shared ev
 The reason joins the top two evidence items with "; ", preferring two different types, ordered by how personal the link is (college, employer, same study city, stack, sector, stage, location), then by points. Hiring signal and technical-founder points count in the score but are never phrased as something you share.
 
 **Truthfulness check:** `src/lib/match/__tests__/reasons.test.ts` re-derives every slot value in every reason from the raw records: the value must normalise to an id in the user's confirmed facts of that kind and in the founder's stored record (startup stack, sectors, city, remote flag, stage, or experiences), the text must equal the templates applied to the stored evidence, and fallback reasons may only name the startup's own sector, city and stage and never say "you". It runs over all 71 founders for the sample CV and four synthetic profiles. Unconfirmed facts are never used, and matches are recomputed after every fact change, so a removed fact disappears from all reasons (checked by curl in the running app).
+
+## Drafts
+
+Built in T5 (6 Dec 2026). Code: `src/lib/draft/` (template, validator, optional Ollama rewrite), `src/lib/mail/` (test send and guardrails).
+
+**How a draft stays true:** the email has five parts and each is filled from one source. Intro: your confirmed facts (name from the CV header, college, past companies, skills). Commonality: only evidence of a shared type (college, employer, study city, stack, sector, stage, location), led by the item the /people reason leads with. Why this startup: the startup's own record (its one-liner, and "I saw you're hiring" only when it publishes roles). Then a fixed ask and sign-off. Every slot used is saved as `facts_used` and shown as a checklist next to the editor, with the founder's side and a source link for shared facts. If the reason has no shared evidence (the 2 Paasa founders for the sample CV), the draft has no commonality sentence and never says "we both". Hiring and technical-founder signals count in the score but are never written as something you share. The startup's `why_me` note is not used: it is my curation note, not a fact about whoever uses the tool.
+
+**Numbers for the sample CV (all 71 founders):** body length 59 to 87 words (limit under 120); 69 drafts have a commonality sentence, 2 have none. Tested in `src/lib/draft/__tests__/template.test.ts`: every fact used appears in the text, every "you" fact is a confirmed fact, every shared fact matches that founder's stored evidence, every startup fact is from the startup record.
+
+**Optional Ollama rewrite:** off unless `OLLAMA_URL` is set (local only). The model sees the template and the facts list; its output is rejected if it adds any capitalised name, number or company not in the template or facts, invents a shared claim, or runs over 130 words. A rejected rewrite falls back to the template and the reason is logged on the `drafted` event. Not exercised with a real model in this build (tests mock Ollama).
+
+**Real generated draft (sample CV "Aarav Mehta" → rank 1, Aseem Gupta, Founder/CTO of SuperKalam; from `POST /api/drafts {top: 5}` on the running app):**
+
+> **Subject:** Also worked at Razorpay, interested in joining SuperKalam
+>
+> Hi Aseem,
+>
+> I'm Aarav Mehta, and I studied at MNIT Jaipur. I've worked at Pixelcraft Labs.
+>
+> We both worked at Razorpay. You build SuperKalam with TypeScript, Node.js and PostgreSQL, the same tools I work with. I'd like to help build SuperKalam ("AI-Powered Super Mentor for Test Prep"), and I saw you're hiring.
+>
+> Would you be open to a 15-minute call about joining the team? Happy to share what I've built.
+>
+> Best,
+> Aarav
+
+Facts used (11): shared: Razorpay (founder side "Razorpay (Early engineering team)", YC page), TypeScript, Node.js, PostgreSQL (startup stack); you: Aarav Mehta, MNIT Jaipur, Pixelcraft Labs; startup: one-liner and hiring signal ("Senior Backend (Fullstack) and React Native engineer roles, plus a remote internship, on its YC page").
+
+**Test send guardrails (PLAN section 8, all unit tested in `src/lib/mail/__tests__/`):** `sendTestEmail(draftId)` has no recipient parameter; the recipient is `TEST_RECIPIENT` and must be in `ALLOWED_TEST_RECIPIENTS`; it is refused if its domain is any startup's domain (or a subdomain) or it equals any known founder address (+tags ignored), re-checked on every send; subject gets `[TEST]` and the body a banner naming the founder; 20 sends per session per rolling 24 hours. Default transport Ethereal needs no setup and never delivers: without `TEST_RECIPIENT` it sends to `test-recipient@example.com` (RFC 2606 reserved domain) and the UI shows the Ethereal preview link. Gmail (app password, own account) and Mailpit (docker) need an explicit allowlisted recipient. Manual check: a real Ethereal send returned a preview URL that showed the `[TEST]` message; a `TEST_RECIPIENT` at `keploy.io` (allowlisted on purpose) was refused with 403 before any SMTP connection.
+
