@@ -35,3 +35,34 @@ Built in T3 on 6 Dec 2026 (IST). Files: `data/seed/startups.json` (the dataset),
 - Low score: TagMango, Explorex, Material Depot (no stack or hiring signal, or a stack far from TypeScript).
 
 **Known limits:** the dataset leans on YC because YC pages are the one allowed source that reliably names founders with structured bios; that skews it towards YC-backed, IIT/BITS-heavy founding teams. Team sizes are YC's self-reported numbers. Founder facts are as current as each page on 6 Dec 2026 and are not re-checked automatically.
+
+## Matching
+
+Built in T4 (6 Dec 2026). Code: `src/lib/match/` (weights in `weights.ts`). Numbers below are for the fictional sample CV (`public/sample-cv.pdf`, "Aarav Mehta": MNIT Jaipur, interned at Razorpay and Pixelcraft Labs, TypeScript/Next.js/Node/Postgres, 22 skills) plus these answers: sectors dev tools + AI, stage pre-seed or seed, Bengaluru or remote. Same result from the pure test (`src/lib/match/__tests__/ranking.test.ts`) and from the running app (`pnpm dev`, upload → confirm → `GET /api/matches`).
+
+**Weights (total 100):** stack overlap 30, sector 20, shared education 15 (same college; 5 for a different college in the same city), shared past employer 10, location 10 (city you want; 7 for remote), stage 10 (7 if the startup's known stage is one you want, +3 if it publishes engineering roles), technical founder 5. Stack points = 30 x (items of their stack you know / size of their stack), with stacks under 4 items counted as 4 so a one-language stack can't give full points. Plain Jaccard was dropped because it punishes users who list many skills. Missing data scores 0: 19 startups have no known stage and 15 publish no stack, and none of them is penalised beyond losing those points.
+
+**Top 5 for the sample CV (71 founders ranked):**
+
+| Rank | Founder | Startup | Score | Reason shown |
+|---|---|---|---|---|
+| 1 | Aseem Gupta (Founder/CTO) | SuperKalam | 69.7 | Also worked at Razorpay; builds with TypeScript like you |
+| 2 | Prateek Sachan | Bolna AI | 60 | Builds with TypeScript like you; works on AI, which you listed as an interest |
+| 3 | Neha Gupta | Keploy | 59.7 | Builds with TypeScript like you; works on Developer tools, which you listed as an interest |
+| 4 | Dipesh Mittal | DrDroid | 57.5 | Builds with TypeScript like you; works on Developer tools, which you listed as an interest |
+| 5 | Agnay Srivastava | Tsenta | 57.1 | Builds with TypeScript like you; works on AI, which you listed as an interest |
+
+Score range 0 to 69.7, median 37. Of the 71 reasons, 69 are built from shared evidence and 2 use the neutral fallback (both Paasa founders: "Fintech startup in Gurugram"); 19 distinct reason strings. Evidence types used in reasons: sector 53, stack 39, location 31, stage 12, company 1. No founder shares the sample's college (the dataset has no MNIT or JECRC founders), so the education feature never fires for this CV; it does for IIT Bombay profiles (12 founders), covered by the tests.
+
+**Reason templates (the only text a reason can contain):**
+- education: "Also studied at {institution}"; same city only: "Also studied in {city}"
+- company: "Also worked at {company}"
+- stack: "Builds with {skill} like you"
+- sector: "Works on {sector}, which you listed as an interest"
+- stage: "{Stage} stage, which you're looking for"
+- location: "Based in {city}, where you want to work" / "Hires remote, which you're open to"
+- fallback (shared points under 8): "{Early-stage} {sector} startup in {city}{, hiring engineers}", each part only if the startup's record has it.
+
+The reason joins the top two evidence items with "; ", preferring two different types, ordered by how personal the link is (college, employer, same study city, stack, sector, stage, location), then by points. Hiring signal and technical-founder points count in the score but are never phrased as something you share.
+
+**Truthfulness check:** `src/lib/match/__tests__/reasons.test.ts` re-derives every slot value in every reason from the raw records: the value must normalise to an id in the user's confirmed facts of that kind and in the founder's stored record (startup stack, sectors, city, remote flag, stage, or experiences), the text must equal the templates applied to the stored evidence, and fallback reasons may only name the startup's own sector, city and stage and never say "you". It runs over all 71 founders for the sample CV and four synthetic profiles. Unconfirmed facts are never used, and matches are recomputed after every fact change, so a removed fact disappears from all reasons (checked by curl in the running app).
