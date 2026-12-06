@@ -10,6 +10,11 @@ import { refreshMatches } from "@/lib/people/store";
 import { getOrCreateProfile } from "@/lib/session";
 import { badRequest, readJson } from "@/lib/http";
 
+// unpdf (pdf.js) needs the Node.js runtime. Vercel caps request bodies at
+// 4.5 MB, which is why MAX_CV_BYTES is 4 MB.
+export const runtime = "nodejs";
+export const maxDuration = 30;
+
 const pastedSchema = z.object({ text: z.string().trim().min(30, "paste at least a few lines").max(50_000) });
 
 export async function POST(request: Request) {

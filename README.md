@@ -85,7 +85,8 @@ Everything except `DATABASE_URL` is optional. `.env.example` lists every variabl
 
 | Variable | Default | What it does |
 |---|---|---|
-| `DATABASE_URL` | none (required) | Postgres connection string, e.g. `postgres://you@localhost:5432/proofr`. |
+| `DATABASE_URL` | none (required) | Postgres connection string, e.g. `postgres://you@localhost:5432/proofr`. On Neon, the pooled URL. |
+| `DATABASE_URL_UNPOOLED` | none | Optional. Neon's direct URL; `pnpm db:migrate` prefers it when set. |
 | `MAIL_TRANSPORT` | `ethereal` | `ethereal` (preview link, never delivers), `mailpit` (docker inbox) or `gmail` (real inbox, your own account). |
 | `TEST_RECIPIENT` | `test-recipient@example.com` with Ethereal; none otherwise | The only address a test email can go to. It must be your own. |
 | `ALLOWED_TEST_RECIPIENTS` | none | Comma-separated allowlist. `TEST_RECIPIENT` must be on it, or sending is disabled with a message in the UI. |
@@ -168,6 +169,7 @@ Startups were chosen as places the author would want to work: India HQ or India 
 | `pnpm emails:find` | Build founder email candidates with MX and provider lookup (DNS only). Safe to re-run. |
 | `pnpm db:studio` | Drizzle Studio to browse the database |
 | `pnpm cv:sample` | Regenerate the fictional sample CV `public/sample-cv.pdf` |
+| `pnpm smoke [BASE_URL]` | Run the 5-step flow over HTTP against a running app (default `http://localhost:3000`) as a new session; exits 1 on failure. Its one test send happens only via Ethereal. `SMOKE_EXPECT_MASKED=1` also checks hosted email masking. |
 
 ## Tests
 
@@ -198,9 +200,9 @@ src/
   proxy.ts                  anonymous session cookie
 data/seed/                  startups.json (the dataset), selection.csv (every candidate and its score)
 drizzle/                    SQL migrations
-scripts/                    seed.ts, emails-find.ts, make-sample-cv.ts
+scripts/                    seed.ts, emails-find.ts, make-sample-cv.ts, smoke.ts
 public/sample-cv.pdf        fictional sample CV
-docs/                       BRIEF, PLAN, TASKS, NOTES
+docs/                       BRIEF, PLAN, TASKS, NOTES, DEPLOY
 ```
 
 ## Limitations
@@ -218,3 +220,4 @@ docs/                       BRIEF, PLAN, TASKS, NOTES
 - [docs/PLAN.md](docs/PLAN.md): the build plan (architecture, data model, sources, email method, matching, guardrails, UI)
 - [docs/TASKS.md](docs/TASKS.md): task breakdown with a handoff note per task
 - [docs/NOTES.md](docs/NOTES.md): measured numbers (dataset, matching, drafts, email finding, cost per 1,000 founders)
+- [docs/DEPLOY.md](docs/DEPLOY.md): hosting on Vercel Hobby + Neon Free, smoke test, wiping visitor data, free-tier limits

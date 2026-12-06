@@ -15,7 +15,8 @@
     "db:seed": "tsx scripts/seed.ts",
     "emails:find": "tsx scripts/emails-find.ts",
     "db:studio": "drizzle-kit studio",
-    "cv:sample": "tsx scripts/make-sample-cv.ts"
+    "cv:sample": "tsx scripts/make-sample-cv.ts",
+    "smoke": "tsx scripts/smoke.ts"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",

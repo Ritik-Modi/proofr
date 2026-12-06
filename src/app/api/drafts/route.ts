@@ -9,6 +9,9 @@ import { DraftError, countConfirmedFacts, createDrafts, getTestSendState, listDr
 import { createDraftsSchema, type DraftsResponse } from "@/lib/drafts/types";
 import { getOrCreateProfile } from "@/lib/session";
 
+// POST can draft up to 20 people (and compute matches first).
+export const maxDuration = 30;
+
 export async function GET() {
   const profile = await getOrCreateProfile();
   const body: DraftsResponse = {
