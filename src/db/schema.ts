@@ -79,6 +79,23 @@ export type Evidence = {
   sourceUrl: string | null;
 };
 
+/**
+ * One fact a draft email rests on (`drafts.facts_used`), shown as the
+ * "Facts used" checklist. `part` says which sentence used it; `from` says
+ * whose record it comes from: your confirmed facts, a fact you share with the
+ * founder (match evidence), or the startup's own record.
+ */
+export type DraftFact = {
+  part: "subject" | "intro" | "commonality" | "why" | "signoff";
+  from: "you" | "shared" | "startup";
+  kind: string;
+  /** The text as it appears in the email. */
+  value: string;
+  /** For shared facts: the founder's side as stored (e.g. "IIT Bombay (B.Tech)"). */
+  personFact?: string;
+  sourceUrl: string | null;
+};
+
 // ---------- the user's side ----------
 
 export const profiles = pgTable("profiles", {
@@ -249,7 +266,7 @@ export const drafts = pgTable(
       .references(() => people.id, { onDelete: "cascade" }),
     subject: text("subject").notNull(),
     body: text("body").notNull(),
-    factsUsed: jsonb("facts_used").$type<Evidence[]>().notNull().default([]),
+    factsUsed: jsonb("facts_used").$type<DraftFact[]>().notNull().default([]),
     generator: text("generator", { enum: DRAFT_GENERATORS })
       .notNull()
       .default("template"),
