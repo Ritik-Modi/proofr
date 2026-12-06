@@ -2,11 +2,12 @@
 // sheet and on the deep-linkable /people/[id] page. No hooks, so it renders
 // on the server or the client.
 import Link from "next/link";
-import { ArrowUpRight, Briefcase, GraduationCap, Mail, MailSearch } from "lucide-react";
+import { ArrowUpRight, Briefcase, GraduationCap, Mail } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { FEATURES, WEIGHTS, cityName, sectorName, skillName, stageName } from "@/lib/match";
 import type { ExperienceDTO, PersonDetail } from "@/lib/people/types";
+import { EmailCandidates } from "./email-candidates";
 import { EvidenceChip, ScoreBar, SourceLink, evidenceLabel } from "./evidence";
 
 const FEATURE_LABEL: Record<(typeof FEATURES)[number], string> = {
@@ -220,13 +221,7 @@ export function PersonProfile({ detail, showOpenLink = false }: { detail: Person
       </Section>
 
       <Section title="Email">
-        {/* Filled by the email finder (T7): candidates with confidence, masked when hosted. */}
-        <div className="flex items-center gap-2 rounded-lg border border-dashed p-3 text-sm text-muted-foreground" data-slot="email-candidates">
-          <MailSearch className="size-4" aria-hidden />
-          {detail.emailCandidates.count
-            ? `${detail.emailCandidates.count} candidate addresses found.`
-            : "Not looked up yet. Test sends always go to you, never to the founder."}
-        </div>
+        <EmailCandidates data={detail.emailCandidates} />
       </Section>
     </div>
   );

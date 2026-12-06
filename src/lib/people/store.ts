@@ -4,8 +4,10 @@
 import { and, arrayContains, asc, eq, inArray, type SQL } from "drizzle-orm";
 import { getDb } from "@/db";
 import { STAGES, emailCandidates, experiences, matches, people, profileFacts, startups } from "@/db/schema";
+import { shouldMaskEmails } from "@/lib/emailfind/mask";
 import { prepareFacts, rankCandidates, type Candidate } from "@/lib/match";
 import { outreachStatusByPerson } from "@/lib/outreach/store";
+import { toEmailCandidatesDTO } from "./email-candidates";
 import type { MatchFilters, MatchListItem, MatchesResponse, PersonDetail } from "./types";
 
 async function loadCandidates(): Promise<Candidate[]> {
@@ -165,8 +167,8 @@ export async function getPersonDetail(profileId: string, personId: string): Prom
     .from(matches)
     .where(and(eq(matches.profileId, profileId), eq(matches.personId, personId)));
   const total = match ? await db.$count(matches, eq(matches.profileId, profileId)) : 0;
-  // Email candidates are filled by T7 (`pnpm emails:find`); only the count is exposed for now.
-  const candidateCount = await db.$count(emailCandidates, eq(emailCandidates.personId, personId));
+  // Filled by `pnpm emails:find`; masked in toEmailCandidatesDTO when hosted.
+  const candidates = await db.select().from(emailCandidates).where(eq(emailCandidates.personId, personId));
 
   const toExp = (e: (typeof exps)[number]) => ({
     org: e.org,
@@ -221,6 +223,6 @@ export async function getPersonDetail(profileId: string, personId: string): Prom
           computedAt: match.computedAt.toISOString(),
         }
       : null,
-    emailCandidates: { status: "not_checked", count: candidateCount },
+    emailCandidates: toEmailCandidatesDTO(candidates, shouldMaskEmails()),
   };
 }

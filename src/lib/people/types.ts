@@ -1,6 +1,7 @@
 // Shapes returned by the matches and people API routes and used by /people.
 import { z } from "zod";
-import { STAGES, type Evidence, type OUTREACH_STATUSES, type SourceRef } from "@/db/schema";
+import { STAGES, type EMAIL_ORIGINS, type Evidence, type MX_PROVIDERS, type OUTREACH_STATUSES, type SMTP_RESULTS, type SourceRef } from "@/db/schema";
+import type { Band } from "@/lib/emailfind/score";
 
 /** Query of GET /api/matches. Unknown or empty values are ignored. */
 export const matchFiltersSchema = z.object({
@@ -115,6 +116,25 @@ export type PersonDetail = {
     features: Record<string, number>;
     computedAt: string;
   } | null;
-  /** Placeholder until T7 (email finder) fills email_candidates. */
-  emailCandidates: { status: "not_checked"; count: number };
+  /** From `pnpm emails:find`. Never a send target; local parts masked when hosted. */
+  emailCandidates: EmailCandidatesDTO;
+};
+
+export type EmailCandidateDTO = {
+  /** Masked to "a****@domain" when `masked` is true. */
+  address: string;
+  pattern: string | null;
+  origin: (typeof EMAIL_ORIGINS)[number];
+  confidence: number;
+  band: Band;
+  mxProvider: (typeof MX_PROVIDERS)[number] | null;
+  smtpResult: (typeof SMTP_RESULTS)[number];
+  evidence: string[];
+};
+
+export type EmailCandidatesDTO = {
+  /** Strongest first. Empty when the finder hasn't run for this person. */
+  items: EmailCandidateDTO[];
+  masked: boolean;
+  checkedAt: string | null;
 };

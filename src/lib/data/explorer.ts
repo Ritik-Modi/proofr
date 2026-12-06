@@ -1,8 +1,9 @@
 // Read model for the /data explorer: every startup with its founders and
 // their sourced facts, plus counts by source type. Server only.
-import { asc, inArray } from "drizzle-orm";
+import { asc, eq, inArray } from "drizzle-orm";
 import { getDb } from "@/db";
-import { experiences, people, startups } from "@/db/schema";
+import { emailCandidates, experiences, people, startups } from "@/db/schema";
+import { emailStats, type EmailStats } from "@/lib/emailfind/stats";
 
 export type SourceKind = "yc" | "own_site" | "news" | "github";
 
@@ -61,6 +62,8 @@ export type ExplorerData = {
   totals: { startups: number; founders: number; facts: number; technicalFounders: number };
   /** Distinct source pages per kind, across startups and founder facts. */
   sourcePages: Record<SourceKind, number>;
+  /** Email finder results (`pnpm emails:find`); candidates is 0 before it runs. */
+  emails: EmailStats;
 };
 
 export async function getExplorerData(): Promise<ExplorerData> {
@@ -128,7 +131,20 @@ export async function getExplorerData(): Promise<ExplorerData> {
     pages[sourceKind(e.sourceUrl, startup?.domain)].add(e.sourceUrl);
   }
 
+  const candidateRows = await db
+    .select({
+      personId: emailCandidates.personId,
+      domain: startups.domain,
+      confidence: emailCandidates.confidence,
+      mxProvider: emailCandidates.mxProvider,
+      smtpResult: emailCandidates.smtpResult,
+    })
+    .from(emailCandidates)
+    .innerJoin(people, eq(emailCandidates.personId, people.id))
+    .innerJoin(startups, eq(people.startupId, startups.id));
+
   return {
+    emails: emailStats(candidateRows),
     startups: list,
     totals: {
       startups: list.length,

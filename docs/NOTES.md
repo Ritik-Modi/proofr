@@ -96,3 +96,51 @@ Facts used (11): shared: Razorpay (founder side "Razorpay (Early engineering tea
 
 **Test send guardrails (PLAN section 8, all unit tested in `src/lib/mail/__tests__/`):** `sendTestEmail(draftId)` has no recipient parameter; the recipient is `TEST_RECIPIENT` and must be in `ALLOWED_TEST_RECIPIENTS`; it is refused if its domain is any startup's domain (or a subdomain) or it equals any known founder address (+tags ignored), re-checked on every send; subject gets `[TEST]` and the body a banner naming the founder; 20 sends per session per rolling 24 hours. Default transport Ethereal needs no setup and never delivers: without `TEST_RECIPIENT` it sends to `test-recipient@example.com` (RFC 2606 reserved domain) and the UI shows the Ethereal preview link. Gmail (app password, own account) and Mailpit (docker) need an explicit allowlisted recipient. Manual check: a real Ethereal send returned a preview URL that showed the `[TEST]` message; a `TEST_RECIPIENT` at `keploy.io` (allowlisted on purpose) was refused with 403 before any SMTP connection.
 
+
+## Email finding
+
+Built in T7 (6 Dec 2026). Code: `src/lib/emailfind/` (pure, tested in `src/lib/emailfind/__tests__/`), run with `pnpm emails:find` (`scripts/emails-find.ts` → `src/lib/emailfind/run.ts`). Numbers below are from the run on the local `proofr` database (34 startups, 71 founders) on 6 Dec 2026, 14:34 IST. The run is DNS only: one MX lookup per domain through `node:dns/promises`, 300 ms apart. It never opens a connection to a mail server, and nothing is sent.
+
+**What ran:** step 1 (published address) had nothing to work with: no founder or company address is published on the pages we sourced (`public_email` and `generic_email` are null for all 71 / 34), so step 3 (corroboration) also had no input. Both steps are implemented and tested with synthetic data, and they switch on as soon as the seed carries a published address. Steps 2 (patterns), 4 (MX + provider) and 6 (score) ran for everyone. Step 5 (SMTP via Reacher) is an adapter only: it refuses any domain outside `REACHER_ALLOWED_DOMAINS` (your own) and `pnpm emails:find` never calls it. It is tested with a mocked fetch; it was not run live because Docker isn't installed on the build machine.
+
+**Measured on the sample:**
+
+| Measure | Value |
+|---|---|
+| Founders processed | 71 (0 opted out) |
+| Published addresses found (step 1) | 0 |
+| Domains with a corroborated format (step 3) | 0 |
+| Candidates generated (step 2) | 566 (8.0 per founder): 68 founders × 8 patterns, 2 founders with multi-part surnames × 10 (8 + 2 joined-surname forms: Manas Kumar Verma, Vimal Singh Rathore), 1 founder with an initial-only surname × 2 (Abhishek E: `first@`, `first.l@`) |
+| Domains | 34 (2.1 founders per domain) |
+| Domains with MX | 34 of 34 (100%); 0 with no MX, 0 lookups failed |
+| Mail provider split | Google Workspace 32 (94%), other 2 (6%: `flatx.co` on GoDaddy `secureserver.net`, `getcore.me` on Amazon SES inbound), Microsoft 365 0, Zoho 0 |
+| Confidence | `first@` 40 (prior 30 + MX 10), `first.last@` 35, `firstlast@` 25, `f.last@` 22, `flast@` 20, `first_last@` 18, `last@` 16, `first.l@` 15, joined-surname forms 15 |
+| Band distribution (founders, by best candidate) | likely 0, possible 0, guess 71, no MX 0 |
+| Band distribution (all candidates) | likely 0, possible 0, guess 566, no MX 0 |
+| Catch-all | unknown for all 34 domains / 566 candidates (not probed) |
+
+Reading it honestly: with no published address to corroborate and no SMTP check, the best any founder can reach is 40 ("guess"). That is the correct output for pattern + MX alone: it says which address to try first (`first@` at a small Google Workspace startup) without pretending it is verified. One corroborating address on a domain moves that pattern to 75 ("possible") for every co-founder there; a deliverable SMTP answer on a non-catch-all domain adds 30 more. Google Workspace on 94% of domains is the useful finding for step 5: Google answers RCPT TO per address unless the admin set up a catch-all route, so probing from a proper VPS would be informative for most of this sample. The two "other" domains would need to be tested one by one.
+
+**Indian name handling (all unit tested):** honorifics and suffixes dropped (Dr, Shri, Smt, CA, Jr ...); diacritics stripped (Āditya → aditya); initials kept as initials (A. Kumar → `a.kumar@`, `akumar@`, `kumar@` only; R.K. Sharma; Abhishek E → no surname patterns); single names → `first@` only; multi-part surnames use the last word and add the joined form at prior 5 (the seed's own first/last split decides where the surname starts); transliteration variants (th/t, dh/d, ee/i, oo/u, v/w, sh/s, ksh/x ...) available as an option at prior 5, off in the run so the candidate list stays short.
+
+**Hosted mode:** the profile view and `GET /api/people/[id]` mask every local part (`a****@dodopayments.com`) when `HOSTED=1` or `NODE_ENV=production`; masking happens on the server, so the full guess never reaches the browser (test in `src/lib/people/__tests__/email-candidates.test.ts`). Candidates are never a send target: T5's guardrail re-reads `email_candidates` on every test send. Checked by hand: with `TEST_RECIPIENT` set to a candidate address (`ayush@dodopayments.com`, allowlisted on purpose) the test-send route returned 403 `startup_domain`, and the same address with the domain rule switched off is refused by the candidate rule (`founder_address`).
+
+### Cost per 1,000 founders
+
+Measured inputs from this sample: 8.0 candidates per founder, 2.1 founders per domain (≈ 480 domains per 1,000 founders, so ≈ 480 MX lookups and ≈ 480 catch-all probes), 100% of domains with MX, 0% published addresses on the pages a curator reads. Catch-all share is **not measured** (we did not probe founder domains), so the waterfall row still uses the PLAN's 20 to 35% assumption.
+
+Vendor prices below were read from public pricing pages on **6 Dec 2026** and are **estimates to be re-checked** before quoting: plans change often, and per-1,000 figures are pro-rata from a plan's monthly credits (you'd pay the whole plan or pack).
+- Hunter (https://hunter.io/pricing): Starter $49/month for 2,000 credits ($34/month billed yearly), Growth $149/month for 10,000, Scale $299/month for 25,000. 1 credit per email found by Email Finder (free if not found); 0.5 credit per verification (free if unknown). Credits reset monthly.
+- ZeroBounce (https://www.zerobounce.net/email-validation-pricing): pay-as-you-go from $39 for 2,000 validations (minimum purchase; ≈ $19.50 per 1,000); ZeroBounce ONE subscription from $99/month (min 10,000 credits); "unknown" results not charged; Email Finder 20 credits per hit.
+- NeverBounce (https://www.neverbounce.com/pricing): the page renders its prices with JavaScript, so no figure could be read on 6 Dec 2026. The PLAN's ~$8 per 1,000 is kept as an unverified estimate.
+- VPS with port 25 open (~$5 to $7/month) and a HELO domain (~$1/month): PLAN estimates, not re-checked.
+
+| Option | Line items (measured inputs) | Est. cost per 1,000 founders |
+|---|---|---|
+| Free tier (what we built and ran) | ≈ 480 MX lookups + 8,000 generated candidates: $0 compute. Curation to collect names, roles and domains: ~3 to 5 min per founder ≈ 50 to 80 hours. | $0 cash; time is the real cost (≈ ₹15k to ₹25k at ~₹300/hr) |
+| Self-hosted / DIY (Reacher) | + VPS with port 25 ~$5 to $7/month + HELO domain ~$1. ≈ 480 catch-all probes + up to 8,000 candidate probes (fewer if you stop at the first accepted address, in prior order), throttled over a few days. | ≈ $6 to $10 cash + curation time |
+| Waterfall (recommended at scale) | DIY for all; paid verifier only for the top candidate of founders whose domain is catch-all or unknown (20 to 35%, assumed) = 200 to 350 checks at ZeroBounce ≈ $19.50/1,000. | ≈ $10 to $17 pro-rata (+ $39 minimum ZeroBounce purchase the first time) |
+| Paid finder for context (Hunter) | 1,000 Email Finder lookups = up to 1,000 credits (only found ones are charged). Starter $49 covers it in one month. | ≈ $17 to $25 pro-rata ($34 to $49 Starter month); curation still needed to pick startups and founders |
+| Paid verify-only for context | Top 1 candidate per founder: 1,000 checks. All 8 candidates: 8,000 checks. ZeroBounce ≈ $19.50/1,000; Hunter verifier 0.5 credit each (8,000 → 4,000 credits ≈ $60 pro-rata on Growth). | ≈ $20 (top 1, ZeroBounce) to ≈ $156 (all 8, ZeroBounce); ≈ $7.50 to $60 on Hunter credits |
+
+The measured 8.0 candidates per founder (vs the PLAN's ~6) is why verifying every candidate with a paid service is the worst option: verify the top one or two in prior order, or probe yourself and only pay for the unknowns.

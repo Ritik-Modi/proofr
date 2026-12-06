@@ -36,7 +36,8 @@ export const FACT_SOURCES = ["cv", "answer", "manual"] as const;
 export const STAGES = ["pre-seed", "seed", "series-a", "series-b+"] as const;
 export const EXPERIENCE_KINDS = ["work", "education"] as const;
 export const EMAIL_ORIGINS = ["public_page", "pattern", "corroborated"] as const;
-export const MX_PROVIDERS = ["google", "microsoft", "zoho", "other"] as const;
+// "none" = the domain has no MX record (null when the lookup failed).
+export const MX_PROVIDERS = ["google", "microsoft", "zoho", "other", "none"] as const;
 export const SMTP_RESULTS = [
   "not_checked",
   "deliverable",

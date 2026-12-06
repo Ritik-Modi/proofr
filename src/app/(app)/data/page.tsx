@@ -3,6 +3,9 @@ import { PageHeader } from "@/components/shell/page-header";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { CITIES, SECTORS, SKILLS, STAGE_TERMS } from "@/lib/cv";
 import { getExplorerData } from "@/lib/data/explorer";
+import { BandBadge } from "@/components/people/email-candidates";
+import { BANDS } from "@/lib/emailfind/score";
+import type { EmailStats } from "@/lib/emailfind/stats";
 
 // Reads the database on every request (and keeps `next build` DB-free).
 export const dynamic = "force-dynamic";
@@ -19,6 +22,57 @@ function Stat({ value, label }: { value: number; label: string }) {
   );
 }
 
+const PROVIDERS: [keyof EmailStats["providers"], string][] = [
+  ["google", "Google Workspace"],
+  ["microsoft", "Microsoft 365"],
+  ["zoho", "Zoho"],
+  ["other", "Other"],
+  ["none", "No MX"],
+  ["unknown", "Lookup failed"],
+];
+
+function EmailCard({ s }: { s: EmailStats }) {
+  return (
+    <Card>
+      <CardHeader>
+        <CardTitle>Founder emails</CardTitle>
+        <CardDescription>
+          {s.candidates
+            ? `${s.candidates} candidate addresses for ${s.founders} founders, from name patterns and one MX lookup per domain. None is SMTP-probed, so catch-all is unknown, and none is ever a send target.`
+            : "Not looked up yet. Run pnpm emails:find."}
+        </CardDescription>
+      </CardHeader>
+      {s.candidates > 0 && (
+        <CardContent className="space-y-3 text-sm">
+          <div>
+            <div className="mb-1 text-xs text-muted-foreground">Founders by best candidate</div>
+            <div className="flex flex-wrap gap-3">
+              {BANDS.map((b) => (
+                <span key={b} className="flex items-center gap-1.5">
+                  <BandBadge band={b} />
+                  <span className="font-medium tabular-nums">{s.foundersByBand[b]}</span>
+                </span>
+              ))}
+            </div>
+          </div>
+          <div>
+            <div className="mb-1 text-xs text-muted-foreground">
+              Mail provider ({s.domainsWithMx} of {s.domains} domains have MX)
+            </div>
+            <div className="flex flex-wrap gap-x-4 gap-y-1">
+              {PROVIDERS.filter(([p]) => s.providers[p] > 0 || p === "google" || p === "microsoft" || p === "zoho").map(([p, label]) => (
+                <span key={p}>
+                  {label} <span className="font-medium tabular-nums">{s.providers[p]}</span>
+                </span>
+              ))}
+            </div>
+          </div>
+        </CardContent>
+      )}
+    </Card>
+  );
+}
+
 export default async function DataPage() {
   const data = await getExplorerData();
   const { totals, sourcePages } = data;
@@ -32,14 +86,17 @@ export default async function DataPage() {
       />
 
       <div className="mb-6 grid gap-4 lg:grid-cols-[1fr_1.4fr]">
-        <Card>
-          <CardContent className="grid grid-cols-2 gap-4 sm:grid-cols-4">
-            <Stat value={totals.startups} label="startups" />
-            <Stat value={totals.founders} label="founders" />
-            <Stat value={totals.technicalFounders} label="technical founders" />
-            <Stat value={totals.facts} label="sourced past roles and degrees" />
-          </CardContent>
-        </Card>
+        <div className="space-y-4">
+          <Card>
+            <CardContent className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+              <Stat value={totals.startups} label="startups" />
+              <Stat value={totals.founders} label="founders" />
+              <Stat value={totals.technicalFounders} label="technical founders" />
+              <Stat value={totals.facts} label="sourced past roles and degrees" />
+            </CardContent>
+          </Card>
+          <EmailCard s={data.emails} />
+        </div>
         <Card>
           <CardHeader>
             <CardTitle>How this was sourced</CardTitle>
