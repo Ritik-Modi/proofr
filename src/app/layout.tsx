@@ -7,9 +7,18 @@ import "./globals.css";
 const geistSans = Geist({ variable: "--font-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
+const description = "Cold emails to Indian startup founders, built on what you have in common.";
+
+// Absolute base for the OG image URL: the Vercel production domain when deployed, else localhost.
+const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000";
+
 export const metadata: Metadata = {
-  title: "Common Ground",
-  description: "Cold emails to Indian startup founders, built on what you have in common.",
+  metadataBase: new URL(siteUrl),
+  title: { default: "Common Ground", template: "%s · Common Ground" },
+  description,
+  applicationName: "Common Ground",
+  openGraph: { title: "Common Ground", description, siteName: "Common Ground", type: "website" },
+  twitter: { card: "summary_large_image", title: "Common Ground", description },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

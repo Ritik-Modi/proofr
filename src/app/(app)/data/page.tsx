@@ -1,4 +1,6 @@
 import { StartupTable, type Labels } from "@/components/data/startup-table";
+import { Database } from "lucide-react";
+import { EmptyState } from "@/components/shell/empty-state";
 import { PageHeader } from "@/components/shell/page-header";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { CITIES, SECTORS, SKILLS, STAGE_TERMS } from "@/lib/cv";
@@ -6,6 +8,8 @@ import { getExplorerData } from "@/lib/data/explorer";
 import { BandBadge } from "@/components/people/email-candidates";
 import { BANDS } from "@/lib/emailfind/score";
 import type { EmailStats } from "@/lib/emailfind/stats";
+
+export const metadata = { title: "Data" };
 
 // Reads the database on every request (and keeps `next build` DB-free).
 export const dynamic = "force-dynamic";
@@ -125,14 +129,9 @@ export default async function DataPage() {
       {data.startups.length ? (
         <StartupTable startups={data.startups} labels={labels} />
       ) : (
-        <Card className="border-dashed">
-          <CardHeader>
-            <CardTitle>No startups yet</CardTitle>
-            <CardDescription>
-              Run <code>pnpm db:seed</code> to load <code>data/seed/startups.json</code>.
-            </CardDescription>
-          </CardHeader>
-        </Card>
+        <EmptyState icon={Database} title="No startups yet">
+          Run <code>pnpm db:seed</code> to load <code>data/seed/startups.json</code>.
+        </EmptyState>
       )}
     </>
   );

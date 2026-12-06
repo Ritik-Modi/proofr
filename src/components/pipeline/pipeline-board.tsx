@@ -4,11 +4,9 @@
 // card, drag a card to an allowed column) with a table toggle, and a detail
 // sheet per card. Statuses and allowed moves come from lib/outreach/status.
 import { useState } from "react";
-import Link from "next/link";
-import { AlertTriangle, ArrowRight, Columns3, ShieldCheck, Table2 } from "lucide-react";
+import { AlertTriangle, Columns3, ShieldCheck, Table2 } from "lucide-react";
 import { toast } from "sonner";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
+import { EmptyState } from "@/components/shell/empty-state";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { OUTREACH_STATUSES } from "@/db/schema";
@@ -124,22 +122,10 @@ export function PipelineBoard({ initial }: { initial: OutreachListResponse }) {
 
   if (!items.length) {
     return (
-      <Card className="max-w-xl border-dashed">
-        <CardContent className="flex flex-col items-start gap-3 py-6">
-          <Columns3 className="size-6 text-muted-foreground" aria-hidden />
-          <div>
-            <p className="font-medium">No outreach yet</p>
-            <p className="text-sm text-muted-foreground">
-              Pick founders on People and draft an email. Each draft starts a card here, and you track what happened after you send it from your own mailbox.
-            </p>
-          </div>
-          <Button asChild>
-            <Link href="/people">
-              Go to People <ArrowRight />
-            </Link>
-          </Button>
-        </CardContent>
-      </Card>
+      <EmptyState icon={Columns3} title="No outreach yet" action={{ href: "/drafts", label: "Go to Drafts" }}>
+        Draft an email for a founder and send yourself a test. Each draft starts a card here, and you track what happened after you send it from your own
+        mailbox.
+      </EmptyState>
     );
   }
 

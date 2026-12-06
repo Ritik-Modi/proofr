@@ -164,8 +164,8 @@ export function PeopleTable({ data }: { data: MatchesResponse }) {
               <TableHead>Role</TableHead>
               <TableHead>Company</TableHead>
               <TableHead>City</TableHead>
-              <TableHead>Connection</TableHead>
-              <TableHead className="w-32">Score</TableHead>
+              <TableHead className="w-[34%] min-w-72">Connection</TableHead>
+              <TableHead className="w-28">Score</TableHead>
             </TableRow>
           </TableHeader>
           <TableBody>
@@ -193,7 +193,7 @@ export function PeopleTable({ data }: { data: MatchesResponse }) {
                     </div>
                   )}
                 </TableCell>
-                <TableCell className="text-muted-foreground">{m.person.role}</TableCell>
+                <TableCell className="max-w-40 whitespace-normal text-muted-foreground">{m.person.role}</TableCell>
                 <TableCell>
                   <div>{m.startup.name}</div>
                   <div className="text-xs text-muted-foreground">
@@ -201,7 +201,7 @@ export function PeopleTable({ data }: { data: MatchesResponse }) {
                   </div>
                 </TableCell>
                 <TableCell>{m.startup.city ? cityName(m.startup.city) : "–"}</TableCell>
-                <TableCell className="max-w-md whitespace-normal">
+                <TableCell className="whitespace-normal">
                   <div className="flex flex-wrap gap-1">
                     {m.reasonEvidence.map((e, i) => (
                       <EvidenceChip key={i} e={e} />

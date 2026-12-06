@@ -4,6 +4,8 @@ import { countConfirmedFacts, getTestSendState, listDrafts } from "@/lib/drafts/
 import type { DraftsResponse } from "@/lib/drafts/types";
 import { getOrCreateProfile } from "@/lib/session";
 
+export const metadata = { title: "Drafts" };
+
 // Per-session data on every request.
 export const dynamic = "force-dynamic";
 
@@ -21,6 +23,7 @@ export default async function DraftsPage({ searchParams }: { searchParams: Promi
   return (
     <>
       <PageHeader
+        step={{ n: 3, label: "Review and send" }}
         title="Drafts"
         description="Each email is built from what you and the founder have in common. Review it, edit it, then send a test to yourself."
       />

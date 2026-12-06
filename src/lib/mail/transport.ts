@@ -34,7 +34,7 @@ export function createMailSender(config: EnabledConfig): MailSender {
             secure: account.smtp.secure,
             auth: { user: account.user, pass: account.pass },
           });
-          const info = await transporter.sendMail({ from: `Proofr test <${account.user}>`, ...message });
+          const info = await transporter.sendMail({ from: `Common Ground test <${account.user}>`, ...message });
           return { messageId: info.messageId, previewUrl: nodemailer.getTestMessageUrl(info) || null };
         },
       };
@@ -44,7 +44,7 @@ export function createMailSender(config: EnabledConfig): MailSender {
         kind: "mailpit",
         async send(message) {
           const transporter = nodemailer.createTransport({ host, port, secure: false });
-          const info = await transporter.sendMail({ from: "Proofr test <test@proofr.local>", ...message });
+          const info = await transporter.sendMail({ from: "Common Ground test <test@proofr.local>", ...message });
           // Mailpit's web UI is on 8025 next to its SMTP port 1025.
           return { messageId: info.messageId, previewUrl: `http://${host}:8025` };
         },

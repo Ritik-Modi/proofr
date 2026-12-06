@@ -25,6 +25,15 @@ const metaOf = (type: string): Meta => EVIDENCE_META[type] ?? { kind: "activity"
 
 export const evidenceLabel = (type: string) => metaOf(type).label;
 
+/** Hiring and role are facts about the founder only, never "you both", so they have no "you have" half. */
+export const isSignal = (type: string) => type === "hiring" || type === "role";
+
+/** One-line explanation, e.g. "Same stack: you have TypeScript; they have TypeScript". */
+export function evidenceSentence(e: Evidence, sep = "; "): string {
+  const label = evidenceLabel(e.type);
+  return isSignal(e.type) ? `${label}: ${e.personFact}` : `${label}: you have ${e.userFact}${sep}they have ${e.personFact}`;
+}
+
 /** Short chip text: the shared value itself. */
 export function chipText(e: Evidence): string {
   switch (e.type) {
@@ -52,7 +61,7 @@ export function EvidenceChip({ e, className }: { e: Evidence; className?: string
         KIND_META[meta.kind].chip,
         className,
       )}
-      title={`${meta.label}: you have ${e.userFact}; they have ${e.personFact}`}
+      title={evidenceSentence(e)}
     >
       <Icon className="size-3 shrink-0" aria-hidden />
       <span className="truncate">{chipText(e)}</span>

@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import { FEATURES, WEIGHTS, cityName, sectorName, skillName, stageName } from "@/lib/match";
 import type { ExperienceDTO, PersonDetail } from "@/lib/people/types";
 import { EmailCandidates } from "./email-candidates";
-import { EvidenceChip, ScoreBar, SourceLink, evidenceLabel } from "./evidence";
+import { EvidenceChip, ScoreBar, SourceLink, evidenceLabel, isSignal } from "./evidence";
 
 const FEATURE_LABEL: Record<(typeof FEATURES)[number], string> = {
   stack: "Stack overlap",
@@ -125,8 +125,16 @@ export function PersonProfile({ detail, showOpenLink = false }: { detail: Person
                   <li key={i} className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm">
                     <EvidenceChip e={e} />
                     <span className="text-muted-foreground">
-                      {evidenceLabel(e.type)}: you have <span className="text-foreground">{e.userFact}</span>, they have{" "}
-                      <span className="text-foreground">{e.personFact}</span>
+                      {isSignal(e.type) ? (
+                        <>
+                          {evidenceLabel(e.type)}: <span className="text-foreground">{e.personFact}</span>
+                        </>
+                      ) : (
+                        <>
+                          {evidenceLabel(e.type)}: you have <span className="text-foreground">{e.userFact}</span>, they have{" "}
+                          <span className="text-foreground">{e.personFact}</span>
+                        </>
+                      )}
                     </span>
                     {e.sourceUrl && <SourceLink url={e.sourceUrl} />}
                   </li>

@@ -1,4 +1,5 @@
 // Client-side calls to the profile API. Each returns the new profile state.
+import { notifyProgress } from "@/components/shell/progress-events";
 import type { AnswersInput } from "@/lib/cv/parse-answers";
 import type { FactEditsInput, ProfileState } from "@/lib/profile/types";
 
@@ -6,6 +7,7 @@ async function call(url: string, init: RequestInit): Promise<ProfileState> {
   const res = await fetch(url, init);
   const body = (await res.json().catch(() => ({}))) as ProfileState & { error?: string };
   if (!res.ok) throw new Error(body.error ?? `Request failed (${res.status})`);
+  if (init?.method && init.method !== "GET") notifyProgress();
   return body;
 }
 

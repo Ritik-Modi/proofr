@@ -1,16 +1,19 @@
 import Link from "next/link";
-import { ArrowRight, Users } from "lucide-react";
+import { Users } from "lucide-react";
 import { PeopleTable } from "@/components/people/people-table";
+import { EmptyState } from "@/components/shell/empty-state";
 import { PageHeader } from "@/components/shell/page-header";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
 import { computeMatches, hasMatches, listMatches } from "@/lib/people/store";
 import { parseMatchFilters } from "@/lib/people/types";
 import { getProfileState } from "@/lib/profile/store";
 import { getOrCreateProfile } from "@/lib/session";
 
+export const metadata = { title: "People" };
+
 // Per-session data on every request.
 export const dynamic = "force-dynamic";
+
+const STEP = { n: 2, label: "Find founders" };
 
 export default async function PeoplePage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const profile = await getOrCreateProfile();
@@ -21,23 +24,14 @@ export default async function PeoplePage({ searchParams }: { searchParams: Promi
   if (!confirmed) {
     return (
       <>
-        <PageHeader title="People" description="Founders ranked by what you have in common, with the reason for each." />
-        <Card className="max-w-xl border-dashed">
-          <CardContent className="flex flex-col items-start gap-3 py-6">
-            <Users className="size-6 text-muted-foreground" aria-hidden />
-            <div>
-              <p className="font-medium">Add your background to see your map</p>
-              <p className="text-sm text-muted-foreground">
-                Upload a CV (or try the sample) and confirm what we read. We rank founders only on facts you confirmed.
-              </p>
-            </div>
-            <Button asChild>
-              <Link href="/start">
-                Go to Start <ArrowRight />
-              </Link>
-            </Button>
-          </CardContent>
-        </Card>
+        <PageHeader
+          step={STEP}
+          title="People"
+          description="Founders ranked by what you have in common, with the reason for each."
+        />
+        <EmptyState icon={Users} title="Add your background to see your map" action={{ href: "/start", label: "Go to Start" }}>
+          Upload a CV (or try the sample) and confirm what we read. We rank founders only on facts you confirmed.
+        </EmptyState>
       </>
     );
   }
@@ -50,6 +44,7 @@ export default async function PeoplePage({ searchParams }: { searchParams: Promi
   return (
     <>
       <PageHeader
+        step={STEP}
         title={`${data.total} founders ranked for you${shown}`}
         description={`Ranked by what you have in common, from ${confirmed} confirmed facts. Click a row for the profile and the source of each connection.`}
       />

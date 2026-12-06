@@ -60,7 +60,7 @@ const QUICK_ACTIONS: QuickAction[] = [
     icon: Send,
     title: "Mark as sent",
     description:
-      "Do this after you sent the email yourself, from your own mailbox. Proofr never emails founders; this only records what you did and starts the 5-day follow-up clock.",
+      "Do this after you sent the email yourself, from your own mailbox. Common Ground never emails founders; this only records what you did and starts the 5-day follow-up clock.",
     confirm: "I sent this from my own mailbox",
     placeholder: "Optional: which address you used, any change you made",
   },
@@ -80,7 +80,7 @@ const QUICK_ACTIONS: QuickAction[] = [
     label: "Log follow-up",
     icon: Repeat,
     title: "Log a follow-up",
-    description: "You sent a follow-up from your own mailbox. Proofr does not send it for you.",
+    description: "You sent a follow-up from your own mailbox. Common Ground does not send it for you.",
     confirm: "Log follow-up",
     placeholder: "Optional: what you added",
   },
@@ -335,7 +335,7 @@ function DetailBody({ detail, onDetail }: { detail: OutreachDetail; onDetail: (d
 
       <p className="flex gap-2 rounded-lg border bg-muted/40 px-3 py-2 text-xs text-muted-foreground" data-slot="never-emails">
         <ShieldCheck className="size-4 shrink-0 text-emerald-600" aria-hidden />
-        Proofr never emails founders. Test sends go only to you; &ldquo;Mark sent&rdquo; records an email you sent yourself, from your own mailbox.
+        Common Ground never emails founders. Test sends go only to you; &ldquo;Mark sent&rdquo; records an email you sent yourself, from your own mailbox.
       </p>
 
       <FollowUpCallout item={item} />

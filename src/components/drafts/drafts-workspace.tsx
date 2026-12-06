@@ -18,6 +18,7 @@ import { Textarea } from "@/components/ui/textarea";
 import type { DraftDTO, DraftsResponse, TestSendState } from "@/lib/drafts/types";
 import { cn } from "@/lib/utils";
 import { OutreachStatusBadge } from "@/components/pipeline/status-badge";
+import { EmptyState } from "@/components/shell/empty-state";
 import { createDrafts, saveDraft, sendTest } from "./api";
 import { DraftProfile, FactsUsed } from "./facts-used";
 
@@ -302,18 +303,9 @@ export function DraftsWorkspace({ initial, personParam }: { initial: DraftsRespo
 
   if (!initial.confirmedFacts) {
     return (
-      <Card className="max-w-xl border-dashed">
-        <CardContent className="flex flex-col items-start gap-3 py-6">
-          <Users className="size-6 text-muted-foreground" aria-hidden />
-          <div>
-            <p className="font-medium">Confirm your background first</p>
-            <p className="text-sm text-muted-foreground">Drafts are written only from facts you confirmed on Start, so nothing in an email is guessed.</p>
-          </div>
-          <Button asChild>
-            <Link href="/start">Go to Start</Link>
-          </Button>
-        </CardContent>
-      </Card>
+      <EmptyState icon={Users} title="Confirm your background first" action={{ href: "/start", label: "Go to Start" }}>
+        Drafts are written only from facts you confirmed on Start, so nothing in an email is guessed.
+      </EmptyState>
     );
   }
 
