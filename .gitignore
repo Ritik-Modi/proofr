@@ -40,3 +40,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# real CVs for local testing: keep them in private/ (never committed)
+/private/

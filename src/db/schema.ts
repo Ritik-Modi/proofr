@@ -29,6 +29,8 @@ export const FACT_KINDS = [
   "location",
   "activity",
   "hometown",
+  // Preferred startup stage from the answers (normalized to a STAGES value).
+  "stage",
 ] as const;
 export const FACT_SOURCES = ["cv", "answer", "manual"] as const;
 export const STAGES = ["pre-seed", "seed", "series-a", "series-b+"] as const;
@@ -87,6 +89,8 @@ export const profiles = pgTable("profiles", {
   city: text("city"),
   cvText: text("cv_text"),
   cvFilename: text("cv_filename"),
+  /** Raw onboarding answers, so the form can be refilled. Facts are derived from them. */
+  answers: jsonb("answers").$type<Record<string, unknown>>(),
   onboardedAt: timestamp("onboarded_at", { withTimezone: true }),
   createdAt: createdAt(),
 });

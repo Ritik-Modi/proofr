@@ -1,0 +1,71 @@
+// Skills dictionary. `id` is the `normalized` value stored on skill facts and
+// the vocabulary startups' `tech_stack` should use. `aliases` are matched as
+// whole words anywhere in a CV; `looseAliases` are common English words, so
+// they only count inside the Skills section (e.g. "next", "express").
+export type SkillEntry = {
+  id: string;
+  name: string;
+  aliases: string[];
+  looseAliases?: string[];
+};
+
+export const SKILLS: SkillEntry[] = [
+  { id: "typescript", name: "TypeScript", aliases: ["typescript"], looseAliases: ["ts"] },
+  { id: "javascript", name: "JavaScript", aliases: ["javascript", "ecmascript", "es6"], looseAliases: ["js"] },
+  { id: "react", name: "React", aliases: ["react", "react.js", "reactjs"] },
+  { id: "react-native", name: "React Native", aliases: ["react native"] },
+  { id: "nextjs", name: "Next.js", aliases: ["next.js", "nextjs"], looseAliases: ["next"] },
+  { id: "nodejs", name: "Node.js", aliases: ["node.js", "nodejs"], looseAliases: ["node"] },
+  { id: "express", name: "Express", aliases: ["express.js", "expressjs"], looseAliases: ["express"] },
+  { id: "nestjs", name: "NestJS", aliases: ["nestjs", "nest.js"] },
+  { id: "vue", name: "Vue", aliases: ["vue", "vue.js", "vuejs", "nuxt", "nuxt.js"] },
+  { id: "angular", name: "Angular", aliases: ["angular", "angularjs"] },
+  { id: "svelte", name: "Svelte", aliases: ["svelte", "sveltekit"] },
+  { id: "redux", name: "Redux", aliases: ["redux", "redux toolkit"] },
+  { id: "tailwind", name: "Tailwind CSS", aliases: ["tailwind", "tailwindcss", "tailwind css"] },
+  { id: "html", name: "HTML", aliases: ["html", "html5"] },
+  { id: "css", name: "CSS", aliases: ["css", "css3", "sass", "scss"] },
+  { id: "graphql", name: "GraphQL", aliases: ["graphql", "apollo"] },
+  { id: "trpc", name: "tRPC", aliases: ["trpc"] },
+  { id: "python", name: "Python", aliases: ["python", "python3"] },
+  { id: "django", name: "Django", aliases: ["django"] },
+  { id: "flask", name: "Flask", aliases: ["flask"] },
+  { id: "fastapi", name: "FastAPI", aliases: ["fastapi"] },
+  { id: "java", name: "Java", aliases: ["java"] },
+  { id: "spring", name: "Spring Boot", aliases: ["spring boot", "springboot"], looseAliases: ["spring"] },
+  { id: "kotlin", name: "Kotlin", aliases: ["kotlin"] },
+  { id: "swift", name: "Swift", aliases: ["swiftui"], looseAliases: ["swift"] },
+  { id: "flutter", name: "Flutter", aliases: ["flutter"] },
+  { id: "dart", name: "Dart", aliases: [], looseAliases: ["dart"] },
+  { id: "go", name: "Go", aliases: ["golang"], looseAliases: ["go"] },
+  { id: "rust", name: "Rust", aliases: ["rust"] },
+  { id: "cpp", name: "C++", aliases: ["c++", "cpp"] },
+  { id: "c", name: "C", aliases: [], looseAliases: ["c"] },
+  { id: "csharp", name: "C#", aliases: ["c#", ".net", "dotnet", "asp.net"] },
+  { id: "php", name: "PHP", aliases: ["php", "laravel"] },
+  { id: "ruby", name: "Ruby", aliases: ["ruby", "ruby on rails"] },
+  { id: "sql", name: "SQL", aliases: ["sql"] },
+  { id: "postgres", name: "PostgreSQL", aliases: ["postgresql", "postgres", "psql", "neon db", "supabase"] },
+  { id: "mysql", name: "MySQL", aliases: ["mysql", "mariadb", "planetscale"] },
+  { id: "mongodb", name: "MongoDB", aliases: ["mongodb", "mongoose", "mongo"] },
+  { id: "redis", name: "Redis", aliases: ["redis"] },
+  { id: "firebase", name: "Firebase", aliases: ["firebase", "firestore"] },
+  { id: "prisma", name: "Prisma", aliases: ["prisma"] },
+  { id: "drizzle", name: "Drizzle", aliases: ["drizzle orm"], looseAliases: ["drizzle"] },
+  { id: "docker", name: "Docker", aliases: ["docker"] },
+  { id: "kubernetes", name: "Kubernetes", aliases: ["kubernetes", "k8s"] },
+  { id: "aws", name: "AWS", aliases: ["aws", "amazon web services", "lambda", "ec2", "s3"] },
+  { id: "gcp", name: "Google Cloud", aliases: ["gcp", "google cloud"] },
+  { id: "azure", name: "Azure", aliases: ["azure"] },
+  { id: "vercel", name: "Vercel", aliases: ["vercel"] },
+  { id: "git", name: "Git", aliases: ["git", "github", "gitlab"] },
+  { id: "ci-cd", name: "CI/CD", aliases: ["ci/cd", "github actions", "jenkins"] },
+  { id: "linux", name: "Linux", aliases: ["linux", "bash", "shell scripting"] },
+  { id: "machine-learning", name: "Machine learning", aliases: ["machine learning", "deep learning", "scikit-learn", "sklearn"], looseAliases: ["ml"] },
+  { id: "pytorch", name: "PyTorch", aliases: ["pytorch"] },
+  { id: "tensorflow", name: "TensorFlow", aliases: ["tensorflow", "keras"] },
+  { id: "llm", name: "LLMs", aliases: ["llm", "llms", "langchain", "openai api", "rag", "prompt engineering", "gen ai", "generative ai"] },
+  { id: "figma", name: "Figma", aliases: ["figma"] },
+  { id: "rest-api", name: "REST APIs", aliases: ["rest api", "rest apis", "restful"] },
+  { id: "websockets", name: "WebSockets", aliases: ["websocket", "websockets", "socket.io"] },
+];
