@@ -65,7 +65,9 @@ export const OUTREACH_EVENT_TYPES = [
   "followed_up",
   "meeting_booked",
   "closed",
+  "no_response",
   "note",
+  "next_step",
 ] as const;
 
 /** A source reference stored on startups/people: a URL plus optional note. */

@@ -17,21 +17,18 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import type { DraftDTO, DraftsResponse, TestSendState } from "@/lib/drafts/types";
 import { cn } from "@/lib/utils";
+import { OutreachStatusBadge } from "@/components/pipeline/status-badge";
 import { createDrafts, saveDraft, sendTest } from "./api";
 import { DraftProfile, FactsUsed } from "./facts-used";
 
 const MAX_WORDS = 120;
 const words = (t: string) => t.split(/\s+/).filter(Boolean).length;
 
-const STATUS_LABEL: Record<string, string> = { drafted: "Drafted", test_sent: "Test sent" };
-
 function StatusBadge({ draft }: { draft: DraftDTO }) {
   const status = draft.outreach?.status ?? "drafted";
   return (
     <span className="flex gap-1">
-      <Badge variant={status === "test_sent" ? "default" : "secondary"} className="font-normal">
-        {STATUS_LABEL[status] ?? status.replace(/_/g, " ")}
-      </Badge>
+      <OutreachStatusBadge status={status} />
       {draft.edited && (
         <Badge variant="outline" className="font-normal">
           edited
@@ -198,6 +195,9 @@ function DraftEditor({ draft, testSend, onSaved, onSent, onRegenerate, regenerat
               {draft.lastTestSend.transport === "ethereal" ? "Open Ethereal preview" : "Open mailbox"} <ExternalLink className="size-3.5" />
             </a>
           )}
+          <Link href="/pipeline" className="ml-auto text-xs underline">
+            Sent it from your own mailbox? Mark it sent in Pipeline
+          </Link>
         </div>
       )}
     </div>

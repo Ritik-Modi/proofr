@@ -5,6 +5,7 @@ import { and, arrayContains, asc, eq, inArray, type SQL } from "drizzle-orm";
 import { getDb } from "@/db";
 import { STAGES, emailCandidates, experiences, matches, people, profileFacts, startups } from "@/db/schema";
 import { prepareFacts, rankCandidates, type Candidate } from "@/lib/match";
+import { outreachStatusByPerson } from "@/lib/outreach/store";
 import type { MatchFilters, MatchListItem, MatchesResponse, PersonDetail } from "./types";
 
 async function loadCandidates(): Promise<Candidate[]> {
@@ -109,6 +110,7 @@ export async function listMatches(profileId: string, filters: MatchFilters = {})
 
   const options = await db.select({ sectors: startups.sectors, stage: startups.stage, city: startups.city }).from(startups);
   const uniq = (xs: string[]) => [...new Set(xs)].sort();
+  const statuses = await outreachStatusByPerson(profileId);
 
   const items = rows.map<MatchListItem>(({ match, person, startup }) => ({
     personId: person.id,
@@ -118,6 +120,7 @@ export async function listMatches(profileId: string, filters: MatchFilters = {})
     reasonEvidence: match.reasonEvidence,
     evidence: match.evidence,
     features: match.features,
+    outreachStatus: statuses.get(person.id) ?? null,
     person: { fullName: person.fullName, role: person.role, isTechnical: person.isTechnical },
     startup: {
       name: startup.name,

@@ -1,6 +1,6 @@
 // Shapes returned by the matches and people API routes and used by /people.
 import { z } from "zod";
-import { STAGES, type Evidence, type SourceRef } from "@/db/schema";
+import { STAGES, type Evidence, type OUTREACH_STATUSES, type SourceRef } from "@/db/schema";
 
 /** Query of GET /api/matches. Unknown or empty values are ignored. */
 export const matchFiltersSchema = z.object({
@@ -40,6 +40,8 @@ export type MatchListItem = {
   /** All evidence, strongest first. */
   evidence: Evidence[];
   features: Record<string, number>;
+  /** Pipeline status as you see it (follow-up rule applied); null if never drafted. */
+  outreachStatus: (typeof OUTREACH_STATUSES)[number] | null;
   person: { fullName: string; role: string | null; isTechnical: boolean };
   startup: {
     name: string;

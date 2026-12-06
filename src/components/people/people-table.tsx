@@ -14,6 +14,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { cityName, sectorName, stageName } from "@/lib/match";
 import type { MatchFilters, MatchesResponse, PersonDetail } from "@/lib/people/types";
+import { OutreachStatusBadge } from "@/components/pipeline/status-badge";
 import { EvidenceChip, ScoreBar } from "./evidence";
 import { PersonProfile } from "./person-profile";
 
@@ -185,6 +186,11 @@ export function PeopleTable({ data }: { data: MatchesResponse }) {
                     <Badge variant="outline" className="ml-1.5 h-4 px-1.5 text-[10px]">
                       tech
                     </Badge>
+                  )}
+                  {m.outreachStatus && (
+                    <div className="mt-1">
+                      <OutreachStatusBadge status={m.outreachStatus} className="h-4 px-1.5 text-[10px]" />
+                    </div>
                   )}
                 </TableCell>
                 <TableCell className="text-muted-foreground">{m.person.role}</TableCell>

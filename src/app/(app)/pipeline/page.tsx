@@ -1,11 +1,23 @@
+import { PipelineBoard } from "@/components/pipeline/pipeline-board";
 import { PageHeader } from "@/components/shell/page-header";
-import { Placeholder } from "@/components/shell/placeholder";
+import { listOutreach } from "@/lib/outreach/store";
+import { getOrCreateProfile } from "@/lib/session";
 
-export default function PipelinePage() {
+// Per-session data on every request (and the follow-up rule reads "now").
+export const dynamic = "force-dynamic";
+
+export default async function PipelinePage() {
+  const profile = await getOrCreateProfile();
+  const data = await listOutreach(profile.id);
+  const n = data.items.length;
+
   return (
     <>
-      <PageHeader title="Pipeline" description="Who you contacted and what happened next." />
-      <Placeholder task="T6">Board and table of outreach, notes, next steps and timeline.</Placeholder>
+      <PageHeader
+        title={n ? `Pipeline: ${n} founder${n > 1 ? "s" : ""}` : "Pipeline"}
+        description="Who you contacted and what happened next. Click a card for notes, the next step and the timeline."
+      />
+      <PipelineBoard initial={data} />
     </>
   );
 }

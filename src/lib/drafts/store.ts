@@ -14,6 +14,7 @@ import { drafts, emailCandidates, matches, outreach, outreachEvents, people, pro
 import { DEFAULT_OLLAMA_MODEL, generateDraft } from "@/lib/draft";
 import { prepareFacts } from "@/lib/match";
 import { DAILY_TEST_SEND_LIMIT, readMailConfig, testSendStatus, type Blocklist, type RecordedSend, type SendDeps } from "@/lib/mail";
+import { outreachStatusByPerson } from "@/lib/outreach/store";
 import { computeMatches, hasMatches } from "@/lib/people/store";
 import type { CreateDraftsResponse, DraftDTO, TestSendState } from "./types";
 
@@ -176,6 +177,9 @@ export async function listDrafts(profileId: string, onlyId?: string): Promise<Dr
         .orderBy(desc(outreachEvents.createdAt))
     : [];
 
+  // The status as you see it (a sent email with no reply after 5 days reads as follow_up_due).
+  const statuses = outreachIds.length ? await outreachStatusByPerson(profileId) : new Map();
+
   return rows.map(({ draft, person, startup, match, outreach: o }) => {
     const last = o ? sends.find((s) => s.outreachId === o.id) : undefined;
     const p = (last?.payload ?? {}) as { transport?: string; messageId?: string; previewUrl?: string | null };
@@ -188,7 +192,7 @@ export async function listDrafts(profileId: string, onlyId?: string): Promise<Dr
       generator: draft.generator,
       edited: draft.edited,
       updatedAt: draft.updatedAt.toISOString(),
-      outreach: o ? { id: o.id, status: o.status } : null,
+      outreach: o ? { id: o.id, status: statuses.get(person.id) ?? o.status } : null,
       lastTestSend: last
         ? { at: last.createdAt.toISOString(), transport: p.transport ?? "unknown", messageId: p.messageId ?? null, previewUrl: p.previewUrl ?? null }
         : null,
